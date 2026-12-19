@@ -1,0 +1,17 @@
+services:
+  - type: web
+    name: agentflight-api
+    runtime: docker
+    plan: free
+    dockerfilePath: ./backend/Dockerfile
+    dockerContext: .
+    healthCheckPath: /api/v1/health
+    envVars:
+      - key: AGENTFLIGHT_DEMO_MODE
+        value: "true"
+      - key: AGENTFLIGHT_LIVE_INFERENCE_ENABLED
+        value: "false"
+      - key: AGENTFLIGHT_DATABASE_URL
+        sync: false
+      - key: AGENTFLIGHT_CORS_ORIGINS
+        sync: false

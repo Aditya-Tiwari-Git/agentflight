@@ -1,0 +1,70 @@
+services:
+  db:
+    image: postgres:16.9-alpine
+    environment:
+      POSTGRES_DB: agentflight
+      POSTGRES_USER: agentflight
+      POSTGRES_PASSWORD: agentflight
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U agentflight -d agentflight"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+    ports:
+      - "${AGENTFLIGHT_PG_PORT:-5432}:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+  api:
+    build:
+      context: .
+      dockerfile: backend/Dockerfile
+    environment:
+      AGENTFLIGHT_DATABASE_URL: postgresql+psycopg://agentflight:agentflight@db:5432/agentflight
+      AGENTFLIGHT_DEMO_MODE: ${AGENTFLIGHT_DEMO_MODE:-true}
+      AGENTFLIGHT_BOOTSTRAP_TOKEN: ${AGENTFLIGHT_BOOTSTRAP_TOKEN:-}
+      AGENTFLIGHT_LIVE_INFERENCE_ENABLED: ${AGENTFLIGHT_LIVE_INFERENCE_ENABLED:-false}
+      AGENTFLIGHT_LIVE_ADMIN_TOKEN: ${AGENTFLIGHT_LIVE_ADMIN_TOKEN:-}
+      AGENTFLIGHT_OPENAI_API_KEY: ${AGENTFLIGHT_OPENAI_API_KEY:-}
+      AGENTFLIGHT_OPENAI_MODEL: ${AGENTFLIGHT_OPENAI_MODEL:-gpt-4o-mini}
+      AGENTFLIGHT_LIVE_TIMEOUT_SECONDS: ${AGENTFLIGHT_LIVE_TIMEOUT_SECONDS:-15}
+      AGENTFLIGHT_LIVE_TOKEN_BUDGET: ${AGENTFLIGHT_LIVE_TOKEN_BUDGET:-512}
+      AGENTFLIGHT_LIVE_SESSION_TTL_SECONDS: ${AGENTFLIGHT_LIVE_SESSION_TTL_SECONDS:-1800}
+      AGENTFLIGHT_LIVE_REQUESTS_PER_MINUTE: ${AGENTFLIGHT_LIVE_REQUESTS_PER_MINUTE:-5}
+      AGENTFLIGHT_CORS_ORIGINS: '["http://localhost:3000","http://127.0.0.1:3000"]'
+    command: ["sh", "-c", "alembic upgrade head && uvicorn app.main:app --host 0.0.0.0 --port 8000"]
+    ports:
+      - "8000:8000"
+    healthcheck:
+      test:
+        ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:8000/api/v1/health')"]
+      interval: 5s
+      timeout: 3s
+      retries: 20
+    depends_on:
+      db:
+        condition: service_healthy
+  worker:
+    build:
+      context: .
+      dockerfile: backend/Dockerfile
+    command: ["python", "-m", "app.worker"]
+    environment:
+      AGENTFLIGHT_DATABASE_URL: postgresql+psycopg://agentflight:agentflight@db:5432/agentflight
+    depends_on:
+      db:
+        condition: service_healthy
+      api:
+        condition: service_healthy
+  frontend:
+    build:
+      context: .
+      dockerfile: frontend/Dockerfile
+      args:
+        NEXT_PUBLIC_AGENTFLIGHT_API_URL: http://localhost:8000/api/v1
+    ports:
+      - "3000:80"
+    depends_on:
+      api:
+        condition: service_healthy
+volumes:
+  postgres_data:

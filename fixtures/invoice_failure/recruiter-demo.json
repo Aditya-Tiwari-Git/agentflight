@@ -1,0 +1,4717 @@
+{
+  "comparison": {
+    "first_observable_divergence": {
+      "differences": [
+        {
+          "left": "INV-001",
+          "path": "$.evidence[1].result[0].id",
+          "right": "INV-009"
+        },
+        {
+          "left": "2025-01-10",
+          "path": "$.evidence[1].result[0].issued_at",
+          "right": "2025-03-02"
+        },
+        {
+          "left": "paid",
+          "path": "$.evidence[1].result[0].payment_status",
+          "right": "pending"
+        },
+        {
+          "left": 120.0,
+          "path": "$.evidence[1].result[0].total",
+          "right": 245.0
+        },
+        {
+          "left": "INV-009",
+          "path": "$.evidence[1].result[1].id",
+          "right": "INV-001"
+        },
+        {
+          "left": "2025-03-02",
+          "path": "$.evidence[1].result[1].issued_at",
+          "right": "2025-01-10"
+        },
+        {
+          "left": "pending",
+          "path": "$.evidence[1].result[1].payment_status",
+          "right": "paid"
+        },
+        {
+          "left": 245.0,
+          "path": "$.evidence[1].result[1].total",
+          "right": 120.0
+        },
+        {
+          "left": "INV-001",
+          "path": "$.invoices[0].id",
+          "right": "INV-009"
+        },
+        {
+          "left": "2025-01-10",
+          "path": "$.invoices[0].issued_at",
+          "right": "2025-03-02"
+        },
+        {
+          "left": "paid",
+          "path": "$.invoices[0].payment_status",
+          "right": "pending"
+        },
+        {
+          "left": 120.0,
+          "path": "$.invoices[0].total",
+          "right": 245.0
+        },
+        {
+          "left": "INV-009",
+          "path": "$.invoices[1].id",
+          "right": "INV-001"
+        },
+        {
+          "left": "2025-03-02",
+          "path": "$.invoices[1].issued_at",
+          "right": "2025-01-10"
+        },
+        {
+          "left": "pending",
+          "path": "$.invoices[1].payment_status",
+          "right": "paid"
+        },
+        {
+          "left": 245.0,
+          "path": "$.invoices[1].total",
+          "right": 120.0
+        },
+        {
+          "left": false,
+          "path": "$.tool_calls[1].overridden",
+          "right": true
+        },
+        {
+          "left": "INV-001",
+          "path": "$.tool_calls[1].response[0].id",
+          "right": "INV-009"
+        },
+        {
+          "left": "2025-01-10",
+          "path": "$.tool_calls[1].response[0].issued_at",
+          "right": "2025-03-02"
+        },
+        {
+          "left": "paid",
+          "path": "$.tool_calls[1].response[0].payment_status",
+          "right": "pending"
+        },
+        {
+          "left": 120.0,
+          "path": "$.tool_calls[1].response[0].total",
+          "right": 245.0
+        },
+        {
+          "left": "INV-009",
+          "path": "$.tool_calls[1].response[1].id",
+          "right": "INV-001"
+        },
+        {
+          "left": "2025-03-02",
+          "path": "$.tool_calls[1].response[1].issued_at",
+          "right": "2025-01-10"
+        },
+        {
+          "left": "pending",
+          "path": "$.tool_calls[1].response[1].payment_status",
+          "right": "paid"
+        },
+        {
+          "left": 245.0,
+          "path": "$.tool_calls[1].response[1].total",
+          "right": 120.0
+        },
+        {
+          "left": "9813c2dca0f980fecc59278b67b6bdb210693eae13a83b251bd28ca7e3122c28",
+          "path": "$.tool_calls[1].response_hash",
+          "right": "0371470257ca06b4e8396ebc770f02bbf1305513fd3dbd7318b410d07c0b13e0"
+        }
+      ],
+      "index": 0,
+      "node_name": "get_invoices",
+      "reason": "normalized_event_difference"
+    },
+    "left_branch_id": "run_9c4e7074b8ed:main",
+    "left_final_output": {
+      "answer": "Invoice INV-001 issued 2025-01-10 is paid.",
+      "payment_status": "paid",
+      "selected_invoice": {
+        "id": "INV-001",
+        "issued_at": "2025-01-10",
+        "payment_status": "paid",
+        "total": 120.0
+      }
+    },
+    "left_state_hash": "bd8519a5b1824d67fcc273e8a72e853bf0ba72ab71bcd893704ca2be3ec04d32",
+    "output_differences": [
+      {
+        "left": "Invoice INV-001 issued 2025-01-10 is paid.",
+        "path": "$.answer",
+        "right": "Invoice INV-009 issued 2025-03-02 is pending."
+      },
+      {
+        "left": "paid",
+        "path": "$.payment_status",
+        "right": "pending"
+      },
+      {
+        "left": "INV-001",
+        "path": "$.selected_invoice.id",
+        "right": "INV-009"
+      },
+      {
+        "left": "2025-01-10",
+        "path": "$.selected_invoice.issued_at",
+        "right": "2025-03-02"
+      },
+      {
+        "left": "paid",
+        "path": "$.selected_invoice.payment_status",
+        "right": "pending"
+      },
+      {
+        "left": 120.0,
+        "path": "$.selected_invoice.total",
+        "right": 245.0
+      }
+    ],
+    "right_branch_id": "run_9c4e7074b8ed:branch_demo_fix",
+    "right_final_output": {
+      "answer": "Invoice INV-009 issued 2025-03-02 is pending.",
+      "payment_status": "pending",
+      "selected_invoice": {
+        "id": "INV-009",
+        "issued_at": "2025-03-02",
+        "payment_status": "pending",
+        "total": 245.0
+      }
+    },
+    "right_state_hash": "ef5e4f419ffa0e078255e4f36f83c2e2ce675bfdfa7da060a8d255084a9c2dde",
+    "state_differences": [
+      {
+        "left": "Invoice INV-001 issued 2025-01-10 is paid.",
+        "path": "$.answer",
+        "right": "Invoice INV-009 issued 2025-03-02 is pending."
+      },
+      {
+        "left": "INV-001",
+        "path": "$.evidence[1].result[0].id",
+        "right": "INV-009"
+      },
+      {
+        "left": "2025-01-10",
+        "path": "$.evidence[1].result[0].issued_at",
+        "right": "2025-03-02"
+      },
+      {
+        "left": "paid",
+        "path": "$.evidence[1].result[0].payment_status",
+        "right": "pending"
+      },
+      {
+        "left": 120.0,
+        "path": "$.evidence[1].result[0].total",
+        "right": 245.0
+      },
+      {
+        "left": "INV-009",
+        "path": "$.evidence[1].result[1].id",
+        "right": "INV-001"
+      },
+      {
+        "left": "2025-03-02",
+        "path": "$.evidence[1].result[1].issued_at",
+        "right": "2025-01-10"
+      },
+      {
+        "left": "pending",
+        "path": "$.evidence[1].result[1].payment_status",
+        "right": "paid"
+      },
+      {
+        "left": 245.0,
+        "path": "$.evidence[1].result[1].total",
+        "right": 120.0
+      },
+      {
+        "left": "INV-001",
+        "path": "$.evidence[2].selected",
+        "right": "INV-009"
+      },
+      {
+        "left": "INV-001",
+        "path": "$.evidence[3].invoice_id",
+        "right": "INV-009"
+      },
+      {
+        "left": "paid",
+        "path": "$.evidence[3].status",
+        "right": "pending"
+      },
+      {
+        "left": "Invoice INV-001 issued 2025-01-10 is paid.",
+        "path": "$.evidence[4].answer",
+        "right": "Invoice INV-009 issued 2025-03-02 is pending."
+      },
+      {
+        "left": "INV-001",
+        "path": "$.invoices[0].id",
+        "right": "INV-009"
+      },
+      {
+        "left": "2025-01-10",
+        "path": "$.invoices[0].issued_at",
+        "right": "2025-03-02"
+      },
+      {
+        "left": "paid",
+        "path": "$.invoices[0].payment_status",
+        "right": "pending"
+      },
+      {
+        "left": 120.0,
+        "path": "$.invoices[0].total",
+        "right": 245.0
+      },
+      {
+        "left": "INV-009",
+        "path": "$.invoices[1].id",
+        "right": "INV-001"
+      },
+      {
+        "left": "2025-03-02",
+        "path": "$.invoices[1].issued_at",
+        "right": "2025-01-10"
+      },
+      {
+        "left": "pending",
+        "path": "$.invoices[1].payment_status",
+        "right": "paid"
+      },
+      {
+        "left": 245.0,
+        "path": "$.invoices[1].total",
+        "right": 120.0
+      },
+      {
+        "left": "paid",
+        "path": "$.payment_status",
+        "right": "pending"
+      },
+      {
+        "left": "INV-001",
+        "path": "$.selected_invoice.id",
+        "right": "INV-009"
+      },
+      {
+        "left": "2025-01-10",
+        "path": "$.selected_invoice.issued_at",
+        "right": "2025-03-02"
+      },
+      {
+        "left": "paid",
+        "path": "$.selected_invoice.payment_status",
+        "right": "pending"
+      },
+      {
+        "left": 120.0,
+        "path": "$.selected_invoice.total",
+        "right": 245.0
+      },
+      {
+        "left": false,
+        "path": "$.tool_calls[1].overridden",
+        "right": true
+      },
+      {
+        "left": "INV-001",
+        "path": "$.tool_calls[1].response[0].id",
+        "right": "INV-009"
+      },
+      {
+        "left": "2025-01-10",
+        "path": "$.tool_calls[1].response[0].issued_at",
+        "right": "2025-03-02"
+      },
+      {
+        "left": "paid",
+        "path": "$.tool_calls[1].response[0].payment_status",
+        "right": "pending"
+      },
+      {
+        "left": 120.0,
+        "path": "$.tool_calls[1].response[0].total",
+        "right": 245.0
+      },
+      {
+        "left": "INV-009",
+        "path": "$.tool_calls[1].response[1].id",
+        "right": "INV-001"
+      },
+      {
+        "left": "2025-03-02",
+        "path": "$.tool_calls[1].response[1].issued_at",
+        "right": "2025-01-10"
+      },
+      {
+        "left": "pending",
+        "path": "$.tool_calls[1].response[1].payment_status",
+        "right": "paid"
+      },
+      {
+        "left": 245.0,
+        "path": "$.tool_calls[1].response[1].total",
+        "right": 120.0
+      },
+      {
+        "left": "9813c2dca0f980fecc59278b67b6bdb210693eae13a83b251bd28ca7e3122c28",
+        "path": "$.tool_calls[1].response_hash",
+        "right": "0371470257ca06b4e8396ebc770f02bbf1305513fd3dbd7318b410d07c0b13e0"
+      },
+      {
+        "left": "ae1538f2429317ed9b9cc084741ec02fee6d9b436a82e7977ae8dab240f090fc",
+        "path": "$.tool_calls[2].fingerprint",
+        "right": "07931080cd92a79977f18f0a111b45d7d2b53c8796a535e5bc5de0b1718f8fad"
+      },
+      {
+        "left": "INV-001",
+        "path": "$.tool_calls[2].request.arguments.invoice_id",
+        "right": "INV-009"
+      },
+      {
+        "left": "paid",
+        "path": "$.tool_calls[2].response.payment_status",
+        "right": "pending"
+      },
+      {
+        "left": "62be0f405bb2978215d3238c16d11722ee79de42db7ea7446882258c317fad67",
+        "path": "$.tool_calls[2].response_hash",
+        "right": "ab2b8105ba446a1632b6403269140a11e2e4e0f5a818824c43daa14cb1122c7a"
+      }
+    ]
+  },
+  "corrected_branch": {
+    "branch_id": "run_9c4e7074b8ed:branch_demo_fix",
+    "corrected_capture_hash": "4c39aab11560f3e2053ceef01f931deefc77e591341f5921c787bcdec9623a70",
+    "events": [
+      {
+        "branch_id": "run_9c4e7074b8ed:branch_demo_fix",
+        "event_id": "evt_45d8e3154b13489eaad249eb747eee22",
+        "event_type": "run.started",
+        "node_name": "input",
+        "parent_span_id": null,
+        "payload": {
+          "graph_revision": "invoice-demo-v1",
+          "input": {
+            "customer": {
+              "id": "C-104",
+              "name": "Casey Example",
+              "tier": "standard"
+            },
+            "customer_id": "C-104",
+            "evidence": [
+              {
+                "customer_id": "C-104",
+                "result": {
+                  "id": "C-104",
+                  "name": "Casey Example",
+                  "tier": "standard"
+                },
+                "step": "customer.lookup"
+              }
+            ],
+            "question": "What is my latest invoice's payment status?",
+            "tool_calls": [
+              {
+                "fingerprint": "dace15309ccbfc27a86d1160ee0e8c6bb36acb6a5bd6b830309c2206eccf987a",
+                "graph_revision": "invoice-demo-v1",
+                "kind": "tool",
+                "occurrence": 0,
+                "operation": "customer.lookup",
+                "overridden": false,
+                "provider": "agentflight.synthetic",
+                "request": {
+                  "arguments": {
+                    "customer_id": "C-104"
+                  },
+                  "response_schema": {
+                    "additionalProperties": false,
+                    "properties": {
+                      "id": {
+                        "type": "string"
+                      },
+                      "name": {
+                        "type": "string"
+                      },
+                      "tier": {
+                        "type": "string"
+                      }
+                    },
+                    "required": [
+                      "id",
+                      "name",
+                      "tier"
+                    ],
+                    "type": "object"
+                  },
+                  "tool_schema": {
+                    "additionalProperties": false,
+                    "properties": {
+                      "customer_id": {
+                        "const": "C-104",
+                        "type": "string"
+                      }
+                    },
+                    "required": [
+                      "customer_id"
+                    ],
+                    "type": "object"
+                  }
+                },
+                "response": {
+                  "id": "C-104",
+                  "name": "Casey Example",
+                  "tier": "standard"
+                },
+                "response_hash": "897f6530edcbe898ac74f9a33c78426a58dbb02bdc672bce1f7a556837080918",
+                "span_context": "get_customer"
+              }
+            ]
+          }
+        },
+        "payload_hash": "78b495d8acb49e50d9d35d336058cccafde3fb9fb42f6fb2db83f5d77c75c992",
+        "redaction_applied": false,
+        "run_id": "run_9c4e7074b8ed",
+        "schema_version": 1,
+        "sequence": 1,
+        "span_id": "647e8fe9bb7589a0",
+        "timestamp": "2026-12-15T19:04:13.378347Z",
+        "trace_id": "8a148dd63265a2f3b7d7b8350f0c2d2b"
+      },
+      {
+        "branch_id": "run_9c4e7074b8ed:branch_demo_fix",
+        "event_id": "evt_a48ac5a9f99940f39293d233a59e03b4",
+        "event_type": "tool.result",
+        "node_name": "get_invoices",
+        "parent_span_id": "647e8fe9bb7589a0",
+        "payload": {
+          "graph_revision": "invoice-demo-v1",
+          "output": {
+            "evidence": [
+              {
+                "customer_id": "C-104",
+                "result": {
+                  "id": "C-104",
+                  "name": "Casey Example",
+                  "tier": "standard"
+                },
+                "step": "customer.lookup"
+              },
+              {
+                "customer_id": "C-104",
+                "result": [
+                  {
+                    "id": "INV-009",
+                    "issued_at": "2025-03-02",
+                    "payment_status": "pending",
+                    "total": 245.0
+                  },
+                  {
+                    "id": "INV-001",
+                    "issued_at": "2025-01-10",
+                    "payment_status": "paid",
+                    "total": 120.0
+                  }
+                ],
+                "step": "invoices.list"
+              }
+            ],
+            "invoices": [
+              {
+                "id": "INV-009",
+                "issued_at": "2025-03-02",
+                "payment_status": "pending",
+                "total": 245.0
+              },
+              {
+                "id": "INV-001",
+                "issued_at": "2025-01-10",
+                "payment_status": "paid",
+                "total": 120.0
+              }
+            ],
+            "tool_calls": [
+              {
+                "fingerprint": "dace15309ccbfc27a86d1160ee0e8c6bb36acb6a5bd6b830309c2206eccf987a",
+                "graph_revision": "invoice-demo-v1",
+                "kind": "tool",
+                "occurrence": 0,
+                "operation": "customer.lookup",
+                "overridden": false,
+                "provider": "agentflight.synthetic",
+                "request": {
+                  "arguments": {
+                    "customer_id": "C-104"
+                  },
+                  "response_schema": {
+                    "additionalProperties": false,
+                    "properties": {
+                      "id": {
+                        "type": "string"
+                      },
+                      "name": {
+                        "type": "string"
+                      },
+                      "tier": {
+                        "type": "string"
+                      }
+                    },
+                    "required": [
+                      "id",
+                      "name",
+                      "tier"
+                    ],
+                    "type": "object"
+                  },
+                  "tool_schema": {
+                    "additionalProperties": false,
+                    "properties": {
+                      "customer_id": {
+                        "const": "C-104",
+                        "type": "string"
+                      }
+                    },
+                    "required": [
+                      "customer_id"
+                    ],
+                    "type": "object"
+                  }
+                },
+                "response": {
+                  "id": "C-104",
+                  "name": "Casey Example",
+                  "tier": "standard"
+                },
+                "response_hash": "897f6530edcbe898ac74f9a33c78426a58dbb02bdc672bce1f7a556837080918",
+                "span_context": "get_customer"
+              },
+              {
+                "fingerprint": "9fec733f8e51227c0a26f03ff6ce1dd07093505c0ba3e79580bb9f9398881495",
+                "graph_revision": "invoice-demo-v1",
+                "kind": "tool",
+                "occurrence": 0,
+                "operation": "invoices.list",
+                "overridden": true,
+                "provider": "agentflight.synthetic",
+                "request": {
+                  "arguments": {
+                    "customer_id": "C-104"
+                  },
+                  "response_schema": {
+                    "items": {
+                      "additionalProperties": false,
+                      "properties": {
+                        "id": {
+                          "pattern": "^INV-[0-9]{3}$",
+                          "type": "string"
+                        },
+                        "issued_at": {
+                          "format": "date",
+                          "type": "string"
+                        },
+                        "payment_status": {
+                          "enum": [
+                            "paid",
+                            "pending",
+                            "failed"
+                          ]
+                        },
+                        "total": {
+                          "exclusiveMinimum": 0,
+                          "type": "number"
+                        }
+                      },
+                      "required": [
+                        "id",
+                        "issued_at",
+                        "payment_status",
+                        "total"
+                      ],
+                      "type": "object"
+                    },
+                    "type": "array"
+                  },
+                  "tool_schema": {
+                    "additionalProperties": false,
+                    "properties": {
+                      "customer_id": {
+                        "const": "C-104",
+                        "type": "string"
+                      }
+                    },
+                    "required": [
+                      "customer_id"
+                    ],
+                    "type": "object"
+                  }
+                },
+                "response": [
+                  {
+                    "id": "INV-009",
+                    "issued_at": "2025-03-02",
+                    "payment_status": "pending",
+                    "total": 245.0
+                  },
+                  {
+                    "id": "INV-001",
+                    "issued_at": "2025-01-10",
+                    "payment_status": "paid",
+                    "total": 120.0
+                  }
+                ],
+                "response_hash": "0371470257ca06b4e8396ebc770f02bbf1305513fd3dbd7318b410d07c0b13e0",
+                "span_context": "get_invoices"
+              }
+            ]
+          }
+        },
+        "payload_hash": "d3a8b940f26b7072f91e39b6aaf1229cf2444a6c3ee7e629c5a0b2c1c9f26a5e",
+        "redaction_applied": false,
+        "run_id": "run_9c4e7074b8ed",
+        "schema_version": 1,
+        "sequence": 2,
+        "span_id": "a0a0481b81ab06ea",
+        "timestamp": "2026-12-15T19:04:13.379286Z",
+        "trace_id": "8a148dd63265a2f3b7d7b8350f0c2d2b"
+      },
+      {
+        "branch_id": "run_9c4e7074b8ed:branch_demo_fix",
+        "event_id": "evt_8bab4d5c74fc4fe68bfab4ae1ec1a191",
+        "event_type": "checkpoint.saved",
+        "node_name": "get_invoices",
+        "parent_span_id": "647e8fe9bb7589a0",
+        "payload": {
+          "checkpoint_id": "cp_6ae203d18a4e44f796d98508bd103a92",
+          "graph_revision": "invoice-demo-v1",
+          "pending_node": "select_invoice",
+          "serializer_version": 1,
+          "state": {
+            "customer": {
+              "id": "C-104",
+              "name": "Casey Example",
+              "tier": "standard"
+            },
+            "customer_id": "C-104",
+            "evidence": [
+              {
+                "customer_id": "C-104",
+                "result": {
+                  "id": "C-104",
+                  "name": "Casey Example",
+                  "tier": "standard"
+                },
+                "step": "customer.lookup"
+              },
+              {
+                "customer_id": "C-104",
+                "result": [
+                  {
+                    "id": "INV-009",
+                    "issued_at": "2025-03-02",
+                    "payment_status": "pending",
+                    "total": 245.0
+                  },
+                  {
+                    "id": "INV-001",
+                    "issued_at": "2025-01-10",
+                    "payment_status": "paid",
+                    "total": 120.0
+                  }
+                ],
+                "step": "invoices.list"
+              }
+            ],
+            "invoices": [
+              {
+                "id": "INV-009",
+                "issued_at": "2025-03-02",
+                "payment_status": "pending",
+                "total": 245.0
+              },
+              {
+                "id": "INV-001",
+                "issued_at": "2025-01-10",
+                "payment_status": "paid",
+                "total": 120.0
+              }
+            ],
+            "question": "What is my latest invoice's payment status?",
+            "tool_calls": [
+              {
+                "fingerprint": "dace15309ccbfc27a86d1160ee0e8c6bb36acb6a5bd6b830309c2206eccf987a",
+                "graph_revision": "invoice-demo-v1",
+                "kind": "tool",
+                "occurrence": 0,
+                "operation": "customer.lookup",
+                "overridden": false,
+                "provider": "agentflight.synthetic",
+                "request": {
+                  "arguments": {
+                    "customer_id": "C-104"
+                  },
+                  "response_schema": {
+                    "additionalProperties": false,
+                    "properties": {
+                      "id": {
+                        "type": "string"
+                      },
+                      "name": {
+                        "type": "string"
+                      },
+                      "tier": {
+                        "type": "string"
+                      }
+                    },
+                    "required": [
+                      "id",
+                      "name",
+                      "tier"
+                    ],
+                    "type": "object"
+                  },
+                  "tool_schema": {
+                    "additionalProperties": false,
+                    "properties": {
+                      "customer_id": {
+                        "const": "C-104",
+                        "type": "string"
+                      }
+                    },
+                    "required": [
+                      "customer_id"
+                    ],
+                    "type": "object"
+                  }
+                },
+                "response": {
+                  "id": "C-104",
+                  "name": "Casey Example",
+                  "tier": "standard"
+                },
+                "response_hash": "897f6530edcbe898ac74f9a33c78426a58dbb02bdc672bce1f7a556837080918",
+                "span_context": "get_customer"
+              },
+              {
+                "fingerprint": "9fec733f8e51227c0a26f03ff6ce1dd07093505c0ba3e79580bb9f9398881495",
+                "graph_revision": "invoice-demo-v1",
+                "kind": "tool",
+                "occurrence": 0,
+                "operation": "invoices.list",
+                "overridden": true,
+                "provider": "agentflight.synthetic",
+                "request": {
+                  "arguments": {
+                    "customer_id": "C-104"
+                  },
+                  "response_schema": {
+                    "items": {
+                      "additionalProperties": false,
+                      "properties": {
+                        "id": {
+                          "pattern": "^INV-[0-9]{3}$",
+                          "type": "string"
+                        },
+                        "issued_at": {
+                          "format": "date",
+                          "type": "string"
+                        },
+                        "payment_status": {
+                          "enum": [
+                            "paid",
+                            "pending",
+                            "failed"
+                          ]
+                        },
+                        "total": {
+                          "exclusiveMinimum": 0,
+                          "type": "number"
+                        }
+                      },
+                      "required": [
+                        "id",
+                        "issued_at",
+                        "payment_status",
+                        "total"
+                      ],
+                      "type": "object"
+                    },
+                    "type": "array"
+                  },
+                  "tool_schema": {
+                    "additionalProperties": false,
+                    "properties": {
+                      "customer_id": {
+                        "const": "C-104",
+                        "type": "string"
+                      }
+                    },
+                    "required": [
+                      "customer_id"
+                    ],
+                    "type": "object"
+                  }
+                },
+                "response": [
+                  {
+                    "id": "INV-009",
+                    "issued_at": "2025-03-02",
+                    "payment_status": "pending",
+                    "total": 245.0
+                  },
+                  {
+                    "id": "INV-001",
+                    "issued_at": "2025-01-10",
+                    "payment_status": "paid",
+                    "total": 120.0
+                  }
+                ],
+                "response_hash": "0371470257ca06b4e8396ebc770f02bbf1305513fd3dbd7318b410d07c0b13e0",
+                "span_context": "get_invoices"
+              }
+            ]
+          },
+          "state_hash": "a520613325b70ba06ebdb405fc9513bf5b1b4f10f0e4c02240b2e7fc6db3caef"
+        },
+        "payload_hash": "639e4043783a282d78a5b9f18da0df21edfbb38bda53e123582b6da50a83c79e",
+        "redaction_applied": false,
+        "run_id": "run_9c4e7074b8ed",
+        "schema_version": 1,
+        "sequence": 3,
+        "span_id": "a0a0481b81ab06ea",
+        "timestamp": "2026-12-15T19:04:13.382143Z",
+        "trace_id": "8a148dd63265a2f3b7d7b8350f0c2d2b"
+      },
+      {
+        "branch_id": "run_9c4e7074b8ed:branch_demo_fix",
+        "event_id": "evt_573fdd78803746a5a8194ab0621cd3b8",
+        "event_type": "agent.decision",
+        "node_name": "select_invoice",
+        "parent_span_id": "647e8fe9bb7589a0",
+        "payload": {
+          "graph_revision": "invoice-demo-v1",
+          "output": {
+            "evidence": [
+              {
+                "customer_id": "C-104",
+                "result": {
+                  "id": "C-104",
+                  "name": "Casey Example",
+                  "tier": "standard"
+                },
+                "step": "customer.lookup"
+              },
+              {
+                "customer_id": "C-104",
+                "result": [
+                  {
+                    "id": "INV-009",
+                    "issued_at": "2025-03-02",
+                    "payment_status": "pending",
+                    "total": 245.0
+                  },
+                  {
+                    "id": "INV-001",
+                    "issued_at": "2025-01-10",
+                    "payment_status": "paid",
+                    "total": 120.0
+                  }
+                ],
+                "step": "invoices.list"
+              },
+              {
+                "policy": "first item",
+                "selected": "INV-009",
+                "step": "invoice.select"
+              }
+            ],
+            "selected_invoice": {
+              "id": "INV-009",
+              "issued_at": "2025-03-02",
+              "payment_status": "pending",
+              "total": 245.0
+            }
+          }
+        },
+        "payload_hash": "f38f8ea18b69131b4491b58d3311b54ef070a6cf8347f58f1209492ea226b9ff",
+        "redaction_applied": false,
+        "run_id": "run_9c4e7074b8ed",
+        "schema_version": 1,
+        "sequence": 4,
+        "span_id": "de184ff18da261fc",
+        "timestamp": "2026-12-15T19:04:13.382738Z",
+        "trace_id": "8a148dd63265a2f3b7d7b8350f0c2d2b"
+      },
+      {
+        "branch_id": "run_9c4e7074b8ed:branch_demo_fix",
+        "event_id": "evt_9026c8f517514cfc8cded28dac197c44",
+        "event_type": "checkpoint.saved",
+        "node_name": "select_invoice",
+        "parent_span_id": "647e8fe9bb7589a0",
+        "payload": {
+          "checkpoint_id": "cp_a482042fdf244d4bb4e34c8d0b8ec770",
+          "graph_revision": "invoice-demo-v1",
+          "pending_node": "read_status",
+          "serializer_version": 1,
+          "state": {
+            "customer": {
+              "id": "C-104",
+              "name": "Casey Example",
+              "tier": "standard"
+            },
+            "customer_id": "C-104",
+            "evidence": [
+              {
+                "customer_id": "C-104",
+                "result": {
+                  "id": "C-104",
+                  "name": "Casey Example",
+                  "tier": "standard"
+                },
+                "step": "customer.lookup"
+              },
+              {
+                "customer_id": "C-104",
+                "result": [
+                  {
+                    "id": "INV-009",
+                    "issued_at": "2025-03-02",
+                    "payment_status": "pending",
+                    "total": 245.0
+                  },
+                  {
+                    "id": "INV-001",
+                    "issued_at": "2025-01-10",
+                    "payment_status": "paid",
+                    "total": 120.0
+                  }
+                ],
+                "step": "invoices.list"
+              },
+              {
+                "policy": "first item",
+                "selected": "INV-009",
+                "step": "invoice.select"
+              }
+            ],
+            "invoices": [
+              {
+                "id": "INV-009",
+                "issued_at": "2025-03-02",
+                "payment_status": "pending",
+                "total": 245.0
+              },
+              {
+                "id": "INV-001",
+                "issued_at": "2025-01-10",
+                "payment_status": "paid",
+                "total": 120.0
+              }
+            ],
+            "question": "What is my latest invoice's payment status?",
+            "selected_invoice": {
+              "id": "INV-009",
+              "issued_at": "2025-03-02",
+              "payment_status": "pending",
+              "total": 245.0
+            },
+            "tool_calls": [
+              {
+                "fingerprint": "dace15309ccbfc27a86d1160ee0e8c6bb36acb6a5bd6b830309c2206eccf987a",
+                "graph_revision": "invoice-demo-v1",
+                "kind": "tool",
+                "occurrence": 0,
+                "operation": "customer.lookup",
+                "overridden": false,
+                "provider": "agentflight.synthetic",
+                "request": {
+                  "arguments": {
+                    "customer_id": "C-104"
+                  },
+                  "response_schema": {
+                    "additionalProperties": false,
+                    "properties": {
+                      "id": {
+                        "type": "string"
+                      },
+                      "name": {
+                        "type": "string"
+                      },
+                      "tier": {
+                        "type": "string"
+                      }
+                    },
+                    "required": [
+                      "id",
+                      "name",
+                      "tier"
+                    ],
+                    "type": "object"
+                  },
+                  "tool_schema": {
+                    "additionalProperties": false,
+                    "properties": {
+                      "customer_id": {
+                        "const": "C-104",
+                        "type": "string"
+                      }
+                    },
+                    "required": [
+                      "customer_id"
+                    ],
+                    "type": "object"
+                  }
+                },
+                "response": {
+                  "id": "C-104",
+                  "name": "Casey Example",
+                  "tier": "standard"
+                },
+                "response_hash": "897f6530edcbe898ac74f9a33c78426a58dbb02bdc672bce1f7a556837080918",
+                "span_context": "get_customer"
+              },
+              {
+                "fingerprint": "9fec733f8e51227c0a26f03ff6ce1dd07093505c0ba3e79580bb9f9398881495",
+                "graph_revision": "invoice-demo-v1",
+                "kind": "tool",
+                "occurrence": 0,
+                "operation": "invoices.list",
+                "overridden": true,
+                "provider": "agentflight.synthetic",
+                "request": {
+                  "arguments": {
+                    "customer_id": "C-104"
+                  },
+                  "response_schema": {
+                    "items": {
+                      "additionalProperties": false,
+                      "properties": {
+                        "id": {
+                          "pattern": "^INV-[0-9]{3}$",
+                          "type": "string"
+                        },
+                        "issued_at": {
+                          "format": "date",
+                          "type": "string"
+                        },
+                        "payment_status": {
+                          "enum": [
+                            "paid",
+                            "pending",
+                            "failed"
+                          ]
+                        },
+                        "total": {
+                          "exclusiveMinimum": 0,
+                          "type": "number"
+                        }
+                      },
+                      "required": [
+                        "id",
+                        "issued_at",
+                        "payment_status",
+                        "total"
+                      ],
+                      "type": "object"
+                    },
+                    "type": "array"
+                  },
+                  "tool_schema": {
+                    "additionalProperties": false,
+                    "properties": {
+                      "customer_id": {
+                        "const": "C-104",
+                        "type": "string"
+                      }
+                    },
+                    "required": [
+                      "customer_id"
+                    ],
+                    "type": "object"
+                  }
+                },
+                "response": [
+                  {
+                    "id": "INV-009",
+                    "issued_at": "2025-03-02",
+                    "payment_status": "pending",
+                    "total": 245.0
+                  },
+                  {
+                    "id": "INV-001",
+                    "issued_at": "2025-01-10",
+                    "payment_status": "paid",
+                    "total": 120.0
+                  }
+                ],
+                "response_hash": "0371470257ca06b4e8396ebc770f02bbf1305513fd3dbd7318b410d07c0b13e0",
+                "span_context": "get_invoices"
+              }
+            ]
+          },
+          "state_hash": "badf680bec2f1f1fce754ebd9cfa6d59364a23b6c4039ad166035e7affc36bc0"
+        },
+        "payload_hash": "860c6de7d5958e5e1ef4a6ce72bf16b60c99cf1ea8d1ea5112435dadd01cf5fd",
+        "redaction_applied": false,
+        "run_id": "run_9c4e7074b8ed",
+        "schema_version": 1,
+        "sequence": 5,
+        "span_id": "de184ff18da261fc",
+        "timestamp": "2026-12-15T19:04:13.383140Z",
+        "trace_id": "8a148dd63265a2f3b7d7b8350f0c2d2b"
+      },
+      {
+        "branch_id": "run_9c4e7074b8ed:branch_demo_fix",
+        "event_id": "evt_d885adb44caf471e8c8be5bc0c249842",
+        "event_type": "tool.result",
+        "node_name": "read_status",
+        "parent_span_id": "647e8fe9bb7589a0",
+        "payload": {
+          "graph_revision": "invoice-demo-v1",
+          "output": {
+            "evidence": [
+              {
+                "customer_id": "C-104",
+                "result": {
+                  "id": "C-104",
+                  "name": "Casey Example",
+                  "tier": "standard"
+                },
+                "step": "customer.lookup"
+              },
+              {
+                "customer_id": "C-104",
+                "result": [
+                  {
+                    "id": "INV-009",
+                    "issued_at": "2025-03-02",
+                    "payment_status": "pending",
+                    "total": 245.0
+                  },
+                  {
+                    "id": "INV-001",
+                    "issued_at": "2025-01-10",
+                    "payment_status": "paid",
+                    "total": 120.0
+                  }
+                ],
+                "step": "invoices.list"
+              },
+              {
+                "policy": "first item",
+                "selected": "INV-009",
+                "step": "invoice.select"
+              },
+              {
+                "invoice_id": "INV-009",
+                "status": "pending",
+                "step": "invoice.status"
+              }
+            ],
+            "payment_status": "pending",
+            "tool_calls": [
+              {
+                "fingerprint": "dace15309ccbfc27a86d1160ee0e8c6bb36acb6a5bd6b830309c2206eccf987a",
+                "graph_revision": "invoice-demo-v1",
+                "kind": "tool",
+                "occurrence": 0,
+                "operation": "customer.lookup",
+                "overridden": false,
+                "provider": "agentflight.synthetic",
+                "request": {
+                  "arguments": {
+                    "customer_id": "C-104"
+                  },
+                  "response_schema": {
+                    "additionalProperties": false,
+                    "properties": {
+                      "id": {
+                        "type": "string"
+                      },
+                      "name": {
+                        "type": "string"
+                      },
+                      "tier": {
+                        "type": "string"
+                      }
+                    },
+                    "required": [
+                      "id",
+                      "name",
+                      "tier"
+                    ],
+                    "type": "object"
+                  },
+                  "tool_schema": {
+                    "additionalProperties": false,
+                    "properties": {
+                      "customer_id": {
+                        "const": "C-104",
+                        "type": "string"
+                      }
+                    },
+                    "required": [
+                      "customer_id"
+                    ],
+                    "type": "object"
+                  }
+                },
+                "response": {
+                  "id": "C-104",
+                  "name": "Casey Example",
+                  "tier": "standard"
+                },
+                "response_hash": "897f6530edcbe898ac74f9a33c78426a58dbb02bdc672bce1f7a556837080918",
+                "span_context": "get_customer"
+              },
+              {
+                "fingerprint": "9fec733f8e51227c0a26f03ff6ce1dd07093505c0ba3e79580bb9f9398881495",
+                "graph_revision": "invoice-demo-v1",
+                "kind": "tool",
+                "occurrence": 0,
+                "operation": "invoices.list",
+                "overridden": true,
+                "provider": "agentflight.synthetic",
+                "request": {
+                  "arguments": {
+                    "customer_id": "C-104"
+                  },
+                  "response_schema": {
+                    "items": {
+                      "additionalProperties": false,
+                      "properties": {
+                        "id": {
+                          "pattern": "^INV-[0-9]{3}$",
+                          "type": "string"
+                        },
+                        "issued_at": {
+                          "format": "date",
+                          "type": "string"
+                        },
+                        "payment_status": {
+                          "enum": [
+                            "paid",
+                            "pending",
+                            "failed"
+                          ]
+                        },
+                        "total": {
+                          "exclusiveMinimum": 0,
+                          "type": "number"
+                        }
+                      },
+                      "required": [
+                        "id",
+                        "issued_at",
+                        "payment_status",
+                        "total"
+                      ],
+                      "type": "object"
+                    },
+                    "type": "array"
+                  },
+                  "tool_schema": {
+                    "additionalProperties": false,
+                    "properties": {
+                      "customer_id": {
+                        "const": "C-104",
+                        "type": "string"
+                      }
+                    },
+                    "required": [
+                      "customer_id"
+                    ],
+                    "type": "object"
+                  }
+                },
+                "response": [
+                  {
+                    "id": "INV-009",
+                    "issued_at": "2025-03-02",
+                    "payment_status": "pending",
+                    "total": 245.0
+                  },
+                  {
+                    "id": "INV-001",
+                    "issued_at": "2025-01-10",
+                    "payment_status": "paid",
+                    "total": 120.0
+                  }
+                ],
+                "response_hash": "0371470257ca06b4e8396ebc770f02bbf1305513fd3dbd7318b410d07c0b13e0",
+                "span_context": "get_invoices"
+              },
+              {
+                "fingerprint": "07931080cd92a79977f18f0a111b45d7d2b53c8796a535e5bc5de0b1718f8fad",
+                "graph_revision": "invoice-demo-v1",
+                "kind": "tool",
+                "occurrence": 0,
+                "operation": "invoice.status",
+                "overridden": false,
+                "provider": "agentflight.synthetic",
+                "request": {
+                  "arguments": {
+                    "invoice_id": "INV-009"
+                  },
+                  "response_schema": {
+                    "additionalProperties": false,
+                    "properties": {
+                      "payment_status": {
+                        "enum": [
+                          "paid",
+                          "pending",
+                          "failed"
+                        ]
+                      }
+                    },
+                    "required": [
+                      "payment_status"
+                    ],
+                    "type": "object"
+                  },
+                  "tool_schema": {
+                    "additionalProperties": false,
+                    "properties": {
+                      "invoice_id": {
+                        "pattern": "^INV-[0-9]{3}$",
+                        "type": "string"
+                      }
+                    },
+                    "required": [
+                      "invoice_id"
+                    ],
+                    "type": "object"
+                  }
+                },
+                "response": {
+                  "payment_status": "pending"
+                },
+                "response_hash": "ab2b8105ba446a1632b6403269140a11e2e4e0f5a818824c43daa14cb1122c7a",
+                "span_context": "read_status"
+              }
+            ]
+          }
+        },
+        "payload_hash": "2d70da19f6c5da436d238fc98aa66642dafdc5d2aeca9a928824f4682e77136a",
+        "redaction_applied": false,
+        "run_id": "run_9c4e7074b8ed",
+        "schema_version": 1,
+        "sequence": 6,
+        "span_id": "dc67c3f213d4b6ac",
+        "timestamp": "2026-12-15T19:04:13.384104Z",
+        "trace_id": "8a148dd63265a2f3b7d7b8350f0c2d2b"
+      },
+      {
+        "branch_id": "run_9c4e7074b8ed:branch_demo_fix",
+        "event_id": "evt_ef755562466241069a145df8f93d560c",
+        "event_type": "checkpoint.saved",
+        "node_name": "read_status",
+        "parent_span_id": "647e8fe9bb7589a0",
+        "payload": {
+          "checkpoint_id": "cp_d19d0fc6551b4b68a6600dded58cb556",
+          "graph_revision": "invoice-demo-v1",
+          "pending_node": "format_answer",
+          "serializer_version": 1,
+          "state": {
+            "customer": {
+              "id": "C-104",
+              "name": "Casey Example",
+              "tier": "standard"
+            },
+            "customer_id": "C-104",
+            "evidence": [
+              {
+                "customer_id": "C-104",
+                "result": {
+                  "id": "C-104",
+                  "name": "Casey Example",
+                  "tier": "standard"
+                },
+                "step": "customer.lookup"
+              },
+              {
+                "customer_id": "C-104",
+                "result": [
+                  {
+                    "id": "INV-009",
+                    "issued_at": "2025-03-02",
+                    "payment_status": "pending",
+                    "total": 245.0
+                  },
+                  {
+                    "id": "INV-001",
+                    "issued_at": "2025-01-10",
+                    "payment_status": "paid",
+                    "total": 120.0
+                  }
+                ],
+                "step": "invoices.list"
+              },
+              {
+                "policy": "first item",
+                "selected": "INV-009",
+                "step": "invoice.select"
+              },
+              {
+                "invoice_id": "INV-009",
+                "status": "pending",
+                "step": "invoice.status"
+              }
+            ],
+            "invoices": [
+              {
+                "id": "INV-009",
+                "issued_at": "2025-03-02",
+                "payment_status": "pending",
+                "total": 245.0
+              },
+              {
+                "id": "INV-001",
+                "issued_at": "2025-01-10",
+                "payment_status": "paid",
+                "total": 120.0
+              }
+            ],
+            "payment_status": "pending",
+            "question": "What is my latest invoice's payment status?",
+            "selected_invoice": {
+              "id": "INV-009",
+              "issued_at": "2025-03-02",
+              "payment_status": "pending",
+              "total": 245.0
+            },
+            "tool_calls": [
+              {
+                "fingerprint": "dace15309ccbfc27a86d1160ee0e8c6bb36acb6a5bd6b830309c2206eccf987a",
+                "graph_revision": "invoice-demo-v1",
+                "kind": "tool",
+                "occurrence": 0,
+                "operation": "customer.lookup",
+                "overridden": false,
+                "provider": "agentflight.synthetic",
+                "request": {
+                  "arguments": {
+                    "customer_id": "C-104"
+                  },
+                  "response_schema": {
+                    "additionalProperties": false,
+                    "properties": {
+                      "id": {
+                        "type": "string"
+                      },
+                      "name": {
+                        "type": "string"
+                      },
+                      "tier": {
+                        "type": "string"
+                      }
+                    },
+                    "required": [
+                      "id",
+                      "name",
+                      "tier"
+                    ],
+                    "type": "object"
+                  },
+                  "tool_schema": {
+                    "additionalProperties": false,
+                    "properties": {
+                      "customer_id": {
+                        "const": "C-104",
+                        "type": "string"
+                      }
+                    },
+                    "required": [
+                      "customer_id"
+                    ],
+                    "type": "object"
+                  }
+                },
+                "response": {
+                  "id": "C-104",
+                  "name": "Casey Example",
+                  "tier": "standard"
+                },
+                "response_hash": "897f6530edcbe898ac74f9a33c78426a58dbb02bdc672bce1f7a556837080918",
+                "span_context": "get_customer"
+              },
+              {
+                "fingerprint": "9fec733f8e51227c0a26f03ff6ce1dd07093505c0ba3e79580bb9f9398881495",
+                "graph_revision": "invoice-demo-v1",
+                "kind": "tool",
+                "occurrence": 0,
+                "operation": "invoices.list",
+                "overridden": true,
+                "provider": "agentflight.synthetic",
+                "request": {
+                  "arguments": {
+                    "customer_id": "C-104"
+                  },
+                  "response_schema": {
+                    "items": {
+                      "additionalProperties": false,
+                      "properties": {
+                        "id": {
+                          "pattern": "^INV-[0-9]{3}$",
+                          "type": "string"
+                        },
+                        "issued_at": {
+                          "format": "date",
+                          "type": "string"
+                        },
+                        "payment_status": {
+                          "enum": [
+                            "paid",
+                            "pending",
+                            "failed"
+                          ]
+                        },
+                        "total": {
+                          "exclusiveMinimum": 0,
+                          "type": "number"
+                        }
+                      },
+                      "required": [
+                        "id",
+                        "issued_at",
+                        "payment_status",
+                        "total"
+                      ],
+                      "type": "object"
+                    },
+                    "type": "array"
+                  },
+                  "tool_schema": {
+                    "additionalProperties": false,
+                    "properties": {
+                      "customer_id": {
+                        "const": "C-104",
+                        "type": "string"
+                      }
+                    },
+                    "required": [
+                      "customer_id"
+                    ],
+                    "type": "object"
+                  }
+                },
+                "response": [
+                  {
+                    "id": "INV-009",
+                    "issued_at": "2025-03-02",
+                    "payment_status": "pending",
+                    "total": 245.0
+                  },
+                  {
+                    "id": "INV-001",
+                    "issued_at": "2025-01-10",
+                    "payment_status": "paid",
+                    "total": 120.0
+                  }
+                ],
+                "response_hash": "0371470257ca06b4e8396ebc770f02bbf1305513fd3dbd7318b410d07c0b13e0",
+                "span_context": "get_invoices"
+              },
+              {
+                "fingerprint": "07931080cd92a79977f18f0a111b45d7d2b53c8796a535e5bc5de0b1718f8fad",
+                "graph_revision": "invoice-demo-v1",
+                "kind": "tool",
+                "occurrence": 0,
+                "operation": "invoice.status",
+                "overridden": false,
+                "provider": "agentflight.synthetic",
+                "request": {
+                  "arguments": {
+                    "invoice_id": "INV-009"
+                  },
+                  "response_schema": {
+                    "additionalProperties": false,
+                    "properties": {
+                      "payment_status": {
+                        "enum": [
+                          "paid",
+                          "pending",
+                          "failed"
+                        ]
+                      }
+                    },
+                    "required": [
+                      "payment_status"
+                    ],
+                    "type": "object"
+                  },
+                  "tool_schema": {
+                    "additionalProperties": false,
+                    "properties": {
+                      "invoice_id": {
+                        "pattern": "^INV-[0-9]{3}$",
+                        "type": "string"
+                      }
+                    },
+                    "required": [
+                      "invoice_id"
+                    ],
+                    "type": "object"
+                  }
+                },
+                "response": {
+                  "payment_status": "pending"
+                },
+                "response_hash": "ab2b8105ba446a1632b6403269140a11e2e4e0f5a818824c43daa14cb1122c7a",
+                "span_context": "read_status"
+              }
+            ]
+          },
+          "state_hash": "b17cc961c210dbfc55feb3de9d25de9d3b9d7d45012237212ce54f3409297c47"
+        },
+        "payload_hash": "e53c30a3b9378edb703454b1d51bf7c770735dff076483d26e4db4193e6eee62",
+        "redaction_applied": false,
+        "run_id": "run_9c4e7074b8ed",
+        "schema_version": 1,
+        "sequence": 7,
+        "span_id": "dc67c3f213d4b6ac",
+        "timestamp": "2026-12-15T19:04:13.384715Z",
+        "trace_id": "8a148dd63265a2f3b7d7b8350f0c2d2b"
+      },
+      {
+        "branch_id": "run_9c4e7074b8ed:branch_demo_fix",
+        "event_id": "evt_33217f339a9b461fa117e2b86a978399",
+        "event_type": "agent.output",
+        "node_name": "format_answer",
+        "parent_span_id": "647e8fe9bb7589a0",
+        "payload": {
+          "graph_revision": "invoice-demo-v1",
+          "output": {
+            "answer": "Invoice INV-009 issued 2025-03-02 is pending.",
+            "evidence": [
+              {
+                "customer_id": "C-104",
+                "result": {
+                  "id": "C-104",
+                  "name": "Casey Example",
+                  "tier": "standard"
+                },
+                "step": "customer.lookup"
+              },
+              {
+                "customer_id": "C-104",
+                "result": [
+                  {
+                    "id": "INV-009",
+                    "issued_at": "2025-03-02",
+                    "payment_status": "pending",
+                    "total": 245.0
+                  },
+                  {
+                    "id": "INV-001",
+                    "issued_at": "2025-01-10",
+                    "payment_status": "paid",
+                    "total": 120.0
+                  }
+                ],
+                "step": "invoices.list"
+              },
+              {
+                "policy": "first item",
+                "selected": "INV-009",
+                "step": "invoice.select"
+              },
+              {
+                "invoice_id": "INV-009",
+                "status": "pending",
+                "step": "invoice.status"
+              },
+              {
+                "answer": "Invoice INV-009 issued 2025-03-02 is pending.",
+                "step": "answer.format"
+              }
+            ]
+          }
+        },
+        "payload_hash": "0b17b409113e84924c1f6071f582f1f6077ecd1e8f0bc6862e283262abad0a47",
+        "redaction_applied": false,
+        "run_id": "run_9c4e7074b8ed",
+        "schema_version": 1,
+        "sequence": 8,
+        "span_id": "eca98287c9e35ac1",
+        "timestamp": "2026-12-15T19:04:13.385496Z",
+        "trace_id": "8a148dd63265a2f3b7d7b8350f0c2d2b"
+      },
+      {
+        "branch_id": "run_9c4e7074b8ed:branch_demo_fix",
+        "event_id": "evt_d92e4ea8406545dabb524cf68c285626",
+        "event_type": "run.completed",
+        "node_name": "output",
+        "parent_span_id": null,
+        "payload": {
+          "final_state": {
+            "answer": "Invoice INV-009 issued 2025-03-02 is pending.",
+            "customer": {
+              "id": "C-104",
+              "name": "Casey Example",
+              "tier": "standard"
+            },
+            "customer_id": "C-104",
+            "evidence": [
+              {
+                "customer_id": "C-104",
+                "result": {
+                  "id": "C-104",
+                  "name": "Casey Example",
+                  "tier": "standard"
+                },
+                "step": "customer.lookup"
+              },
+              {
+                "customer_id": "C-104",
+                "result": [
+                  {
+                    "id": "INV-009",
+                    "issued_at": "2025-03-02",
+                    "payment_status": "pending",
+                    "total": 245.0
+                  },
+                  {
+                    "id": "INV-001",
+                    "issued_at": "2025-01-10",
+                    "payment_status": "paid",
+                    "total": 120.0
+                  }
+                ],
+                "step": "invoices.list"
+              },
+              {
+                "policy": "first item",
+                "selected": "INV-009",
+                "step": "invoice.select"
+              },
+              {
+                "invoice_id": "INV-009",
+                "status": "pending",
+                "step": "invoice.status"
+              },
+              {
+                "answer": "Invoice INV-009 issued 2025-03-02 is pending.",
+                "step": "answer.format"
+              }
+            ],
+            "invoices": [
+              {
+                "id": "INV-009",
+                "issued_at": "2025-03-02",
+                "payment_status": "pending",
+                "total": 245.0
+              },
+              {
+                "id": "INV-001",
+                "issued_at": "2025-01-10",
+                "payment_status": "paid",
+                "total": 120.0
+              }
+            ],
+            "payment_status": "pending",
+            "question": "What is my latest invoice's payment status?",
+            "selected_invoice": {
+              "id": "INV-009",
+              "issued_at": "2025-03-02",
+              "payment_status": "pending",
+              "total": 245.0
+            },
+            "tool_calls": [
+              {
+                "fingerprint": "dace15309ccbfc27a86d1160ee0e8c6bb36acb6a5bd6b830309c2206eccf987a",
+                "graph_revision": "invoice-demo-v1",
+                "kind": "tool",
+                "occurrence": 0,
+                "operation": "customer.lookup",
+                "overridden": false,
+                "provider": "agentflight.synthetic",
+                "request": {
+                  "arguments": {
+                    "customer_id": "C-104"
+                  },
+                  "response_schema": {
+                    "additionalProperties": false,
+                    "properties": {
+                      "id": {
+                        "type": "string"
+                      },
+                      "name": {
+                        "type": "string"
+                      },
+                      "tier": {
+                        "type": "string"
+                      }
+                    },
+                    "required": [
+                      "id",
+                      "name",
+                      "tier"
+                    ],
+                    "type": "object"
+                  },
+                  "tool_schema": {
+                    "additionalProperties": false,
+                    "properties": {
+                      "customer_id": {
+                        "const": "C-104",
+                        "type": "string"
+                      }
+                    },
+                    "required": [
+                      "customer_id"
+                    ],
+                    "type": "object"
+                  }
+                },
+                "response": {
+                  "id": "C-104",
+                  "name": "Casey Example",
+                  "tier": "standard"
+                },
+                "response_hash": "897f6530edcbe898ac74f9a33c78426a58dbb02bdc672bce1f7a556837080918",
+                "span_context": "get_customer"
+              },
+              {
+                "fingerprint": "9fec733f8e51227c0a26f03ff6ce1dd07093505c0ba3e79580bb9f9398881495",
+                "graph_revision": "invoice-demo-v1",
+                "kind": "tool",
+                "occurrence": 0,
+                "operation": "invoices.list",
+                "overridden": true,
+                "provider": "agentflight.synthetic",
+                "request": {
+                  "arguments": {
+                    "customer_id": "C-104"
+                  },
+                  "response_schema": {
+                    "items": {
+                      "additionalProperties": false,
+                      "properties": {
+                        "id": {
+                          "pattern": "^INV-[0-9]{3}$",
+                          "type": "string"
+                        },
+                        "issued_at": {
+                          "format": "date",
+                          "type": "string"
+                        },
+                        "payment_status": {
+                          "enum": [
+                            "paid",
+                            "pending",
+                            "failed"
+                          ]
+                        },
+                        "total": {
+                          "exclusiveMinimum": 0,
+                          "type": "number"
+                        }
+                      },
+                      "required": [
+                        "id",
+                        "issued_at",
+                        "payment_status",
+                        "total"
+                      ],
+                      "type": "object"
+                    },
+                    "type": "array"
+                  },
+                  "tool_schema": {
+                    "additionalProperties": false,
+                    "properties": {
+                      "customer_id": {
+                        "const": "C-104",
+                        "type": "string"
+                      }
+                    },
+                    "required": [
+                      "customer_id"
+                    ],
+                    "type": "object"
+                  }
+                },
+                "response": [
+                  {
+                    "id": "INV-009",
+                    "issued_at": "2025-03-02",
+                    "payment_status": "pending",
+                    "total": 245.0
+                  },
+                  {
+                    "id": "INV-001",
+                    "issued_at": "2025-01-10",
+                    "payment_status": "paid",
+                    "total": 120.0
+                  }
+                ],
+                "response_hash": "0371470257ca06b4e8396ebc770f02bbf1305513fd3dbd7318b410d07c0b13e0",
+                "span_context": "get_invoices"
+              },
+              {
+                "fingerprint": "07931080cd92a79977f18f0a111b45d7d2b53c8796a535e5bc5de0b1718f8fad",
+                "graph_revision": "invoice-demo-v1",
+                "kind": "tool",
+                "occurrence": 0,
+                "operation": "invoice.status",
+                "overridden": false,
+                "provider": "agentflight.synthetic",
+                "request": {
+                  "arguments": {
+                    "invoice_id": "INV-009"
+                  },
+                  "response_schema": {
+                    "additionalProperties": false,
+                    "properties": {
+                      "payment_status": {
+                        "enum": [
+                          "paid",
+                          "pending",
+                          "failed"
+                        ]
+                      }
+                    },
+                    "required": [
+                      "payment_status"
+                    ],
+                    "type": "object"
+                  },
+                  "tool_schema": {
+                    "additionalProperties": false,
+                    "properties": {
+                      "invoice_id": {
+                        "pattern": "^INV-[0-9]{3}$",
+                        "type": "string"
+                      }
+                    },
+                    "required": [
+                      "invoice_id"
+                    ],
+                    "type": "object"
+                  }
+                },
+                "response": {
+                  "payment_status": "pending"
+                },
+                "response_hash": "ab2b8105ba446a1632b6403269140a11e2e4e0f5a818824c43daa14cb1122c7a",
+                "span_context": "read_status"
+              }
+            ]
+          },
+          "graph_revision": "invoice-demo-v1"
+        },
+        "payload_hash": "aa106ea06808bd3d6a4975191f7e09a8fa6c4bccb36d9ad07d4976f1f2c62d7b",
+        "redaction_applied": false,
+        "run_id": "run_9c4e7074b8ed",
+        "schema_version": 1,
+        "sequence": 9,
+        "span_id": "647e8fe9bb7589a0",
+        "timestamp": "2026-12-15T19:04:13.385867Z",
+        "trace_id": "8a148dd63265a2f3b7d7b8350f0c2d2b"
+      }
+    ],
+    "final_output": {
+      "answer": "Invoice INV-009 issued 2025-03-02 is pending.",
+      "payment_status": "pending",
+      "selected_invoice": {
+        "id": "INV-009",
+        "issued_at": "2025-03-02",
+        "payment_status": "pending",
+        "total": 245.0
+      }
+    },
+    "final_state": {
+      "answer": "Invoice INV-009 issued 2025-03-02 is pending.",
+      "customer": {
+        "id": "C-104",
+        "name": "Casey Example",
+        "tier": "standard"
+      },
+      "customer_id": "C-104",
+      "evidence": [
+        {
+          "customer_id": "C-104",
+          "result": {
+            "id": "C-104",
+            "name": "Casey Example",
+            "tier": "standard"
+          },
+          "step": "customer.lookup"
+        },
+        {
+          "customer_id": "C-104",
+          "result": [
+            {
+              "id": "INV-009",
+              "issued_at": "2025-03-02",
+              "payment_status": "pending",
+              "total": 245.0
+            },
+            {
+              "id": "INV-001",
+              "issued_at": "2025-01-10",
+              "payment_status": "paid",
+              "total": 120.0
+            }
+          ],
+          "step": "invoices.list"
+        },
+        {
+          "policy": "first item",
+          "selected": "INV-009",
+          "step": "invoice.select"
+        },
+        {
+          "invoice_id": "INV-009",
+          "status": "pending",
+          "step": "invoice.status"
+        },
+        {
+          "answer": "Invoice INV-009 issued 2025-03-02 is pending.",
+          "step": "answer.format"
+        }
+      ],
+      "invoices": [
+        {
+          "id": "INV-009",
+          "issued_at": "2025-03-02",
+          "payment_status": "pending",
+          "total": 245.0
+        },
+        {
+          "id": "INV-001",
+          "issued_at": "2025-01-10",
+          "payment_status": "paid",
+          "total": 120.0
+        }
+      ],
+      "payment_status": "pending",
+      "question": "What is my latest invoice's payment status?",
+      "selected_invoice": {
+        "id": "INV-009",
+        "issued_at": "2025-03-02",
+        "payment_status": "pending",
+        "total": 245.0
+      },
+      "tool_calls": [
+        {
+          "fingerprint": "dace15309ccbfc27a86d1160ee0e8c6bb36acb6a5bd6b830309c2206eccf987a",
+          "graph_revision": "invoice-demo-v1",
+          "kind": "tool",
+          "occurrence": 0,
+          "operation": "customer.lookup",
+          "overridden": false,
+          "provider": "agentflight.synthetic",
+          "request": {
+            "arguments": {
+              "customer_id": "C-104"
+            },
+            "response_schema": {
+              "additionalProperties": false,
+              "properties": {
+                "id": {
+                  "type": "string"
+                },
+                "name": {
+                  "type": "string"
+                },
+                "tier": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "id",
+                "name",
+                "tier"
+              ],
+              "type": "object"
+            },
+            "tool_schema": {
+              "additionalProperties": false,
+              "properties": {
+                "customer_id": {
+                  "const": "C-104",
+                  "type": "string"
+                }
+              },
+              "required": [
+                "customer_id"
+              ],
+              "type": "object"
+            }
+          },
+          "response": {
+            "id": "C-104",
+            "name": "Casey Example",
+            "tier": "standard"
+          },
+          "response_hash": "897f6530edcbe898ac74f9a33c78426a58dbb02bdc672bce1f7a556837080918",
+          "span_context": "get_customer"
+        },
+        {
+          "fingerprint": "9fec733f8e51227c0a26f03ff6ce1dd07093505c0ba3e79580bb9f9398881495",
+          "graph_revision": "invoice-demo-v1",
+          "kind": "tool",
+          "occurrence": 0,
+          "operation": "invoices.list",
+          "overridden": true,
+          "provider": "agentflight.synthetic",
+          "request": {
+            "arguments": {
+              "customer_id": "C-104"
+            },
+            "response_schema": {
+              "items": {
+                "additionalProperties": false,
+                "properties": {
+                  "id": {
+                    "pattern": "^INV-[0-9]{3}$",
+                    "type": "string"
+                  },
+                  "issued_at": {
+                    "format": "date",
+                    "type": "string"
+                  },
+                  "payment_status": {
+                    "enum": [
+                      "paid",
+                      "pending",
+                      "failed"
+                    ]
+                  },
+                  "total": {
+                    "exclusiveMinimum": 0,
+                    "type": "number"
+                  }
+                },
+                "required": [
+                  "id",
+                  "issued_at",
+                  "payment_status",
+                  "total"
+                ],
+                "type": "object"
+              },
+              "type": "array"
+            },
+            "tool_schema": {
+              "additionalProperties": false,
+              "properties": {
+                "customer_id": {
+                  "const": "C-104",
+                  "type": "string"
+                }
+              },
+              "required": [
+                "customer_id"
+              ],
+              "type": "object"
+            }
+          },
+          "response": [
+            {
+              "id": "INV-009",
+              "issued_at": "2025-03-02",
+              "payment_status": "pending",
+              "total": 245.0
+            },
+            {
+              "id": "INV-001",
+              "issued_at": "2025-01-10",
+              "payment_status": "paid",
+              "total": 120.0
+            }
+          ],
+          "response_hash": "0371470257ca06b4e8396ebc770f02bbf1305513fd3dbd7318b410d07c0b13e0",
+          "span_context": "get_invoices"
+        },
+        {
+          "fingerprint": "07931080cd92a79977f18f0a111b45d7d2b53c8796a535e5bc5de0b1718f8fad",
+          "graph_revision": "invoice-demo-v1",
+          "kind": "tool",
+          "occurrence": 0,
+          "operation": "invoice.status",
+          "overridden": false,
+          "provider": "agentflight.synthetic",
+          "request": {
+            "arguments": {
+              "invoice_id": "INV-009"
+            },
+            "response_schema": {
+              "additionalProperties": false,
+              "properties": {
+                "payment_status": {
+                  "enum": [
+                    "paid",
+                    "pending",
+                    "failed"
+                  ]
+                }
+              },
+              "required": [
+                "payment_status"
+              ],
+              "type": "object"
+            },
+            "tool_schema": {
+              "additionalProperties": false,
+              "properties": {
+                "invoice_id": {
+                  "pattern": "^INV-[0-9]{3}$",
+                  "type": "string"
+                }
+              },
+              "required": [
+                "invoice_id"
+              ],
+              "type": "object"
+            }
+          },
+          "response": {
+            "payment_status": "pending"
+          },
+          "response_hash": "ab2b8105ba446a1632b6403269140a11e2e4e0f5a818824c43daa14cb1122c7a",
+          "span_context": "read_status"
+        }
+      ]
+    },
+    "final_state_hash": "ef5e4f419ffa0e078255e4f36f83c2e2ce675bfdfa7da060a8d255084a9c2dde",
+    "fork_checkpoint_id": "cp_69fa9d2e585e472b98ce26483866c7cc",
+    "fork_event_id": "evt_d1d9020132cb4208a22a9bb3dbb05ee4",
+    "mode": "branch_replay",
+    "override": {
+      "replacement": [
+        {
+          "id": "INV-009",
+          "issued_at": "2025-03-02",
+          "payment_status": "pending",
+          "total": 245.0
+        },
+        {
+          "id": "INV-001",
+          "issued_at": "2025-01-10",
+          "payment_status": "paid",
+          "total": 120.0
+        }
+      ],
+      "replacement_hash": "0371470257ca06b4e8396ebc770f02bbf1305513fd3dbd7318b410d07c0b13e0",
+      "target_fingerprint": "9fec733f8e51227c0a26f03ff6ce1dd07093505c0ba3e79580bb9f9398881495"
+    },
+    "parent_branch_id": "run_9c4e7074b8ed:main",
+    "recordings": [
+      {
+        "fingerprint": "dace15309ccbfc27a86d1160ee0e8c6bb36acb6a5bd6b830309c2206eccf987a",
+        "graph_revision": "invoice-demo-v1",
+        "kind": "tool",
+        "occurrence": 0,
+        "operation": "customer.lookup",
+        "provider": "agentflight.synthetic",
+        "request": {
+          "arguments": {
+            "customer_id": "C-104"
+          },
+          "response_schema": {
+            "additionalProperties": false,
+            "properties": {
+              "id": {
+                "type": "string"
+              },
+              "name": {
+                "type": "string"
+              },
+              "tier": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "id",
+              "name",
+              "tier"
+            ],
+            "type": "object"
+          },
+          "tool_schema": {
+            "additionalProperties": false,
+            "properties": {
+              "customer_id": {
+                "const": "C-104",
+                "type": "string"
+              }
+            },
+            "required": [
+              "customer_id"
+            ],
+            "type": "object"
+          }
+        },
+        "response": {
+          "id": "C-104",
+          "name": "Casey Example",
+          "tier": "standard"
+        },
+        "response_hash": "897f6530edcbe898ac74f9a33c78426a58dbb02bdc672bce1f7a556837080918",
+        "schema_version": 1,
+        "span_context": "get_customer"
+      },
+      {
+        "fingerprint": "9fec733f8e51227c0a26f03ff6ce1dd07093505c0ba3e79580bb9f9398881495",
+        "graph_revision": "invoice-demo-v1",
+        "kind": "tool",
+        "occurrence": 0,
+        "operation": "invoices.list",
+        "provider": "agentflight.synthetic",
+        "request": {
+          "arguments": {
+            "customer_id": "C-104"
+          },
+          "response_schema": {
+            "items": {
+              "additionalProperties": false,
+              "properties": {
+                "id": {
+                  "pattern": "^INV-[0-9]{3}$",
+                  "type": "string"
+                },
+                "issued_at": {
+                  "format": "date",
+                  "type": "string"
+                },
+                "payment_status": {
+                  "enum": [
+                    "paid",
+                    "pending",
+                    "failed"
+                  ]
+                },
+                "total": {
+                  "exclusiveMinimum": 0,
+                  "type": "number"
+                }
+              },
+              "required": [
+                "id",
+                "issued_at",
+                "payment_status",
+                "total"
+              ],
+              "type": "object"
+            },
+            "type": "array"
+          },
+          "tool_schema": {
+            "additionalProperties": false,
+            "properties": {
+              "customer_id": {
+                "const": "C-104",
+                "type": "string"
+              }
+            },
+            "required": [
+              "customer_id"
+            ],
+            "type": "object"
+          }
+        },
+        "response": [
+          {
+            "id": "INV-001",
+            "issued_at": "2025-01-10",
+            "payment_status": "paid",
+            "total": 120.0
+          },
+          {
+            "id": "INV-009",
+            "issued_at": "2025-03-02",
+            "payment_status": "pending",
+            "total": 245.0
+          }
+        ],
+        "response_hash": "9813c2dca0f980fecc59278b67b6bdb210693eae13a83b251bd28ca7e3122c28",
+        "schema_version": 1,
+        "span_context": "get_invoices"
+      },
+      {
+        "fingerprint": "07931080cd92a79977f18f0a111b45d7d2b53c8796a535e5bc5de0b1718f8fad",
+        "graph_revision": "invoice-demo-v1",
+        "kind": "tool",
+        "occurrence": 0,
+        "operation": "invoice.status",
+        "provider": "agentflight.synthetic",
+        "request": {
+          "arguments": {
+            "invoice_id": "INV-009"
+          },
+          "response_schema": {
+            "additionalProperties": false,
+            "properties": {
+              "payment_status": {
+                "enum": [
+                  "paid",
+                  "pending",
+                  "failed"
+                ]
+              }
+            },
+            "required": [
+              "payment_status"
+            ],
+            "type": "object"
+          },
+          "tool_schema": {
+            "additionalProperties": false,
+            "properties": {
+              "invoice_id": {
+                "pattern": "^INV-[0-9]{3}$",
+                "type": "string"
+              }
+            },
+            "required": [
+              "invoice_id"
+            ],
+            "type": "object"
+          }
+        },
+        "response": {
+          "payment_status": "pending"
+        },
+        "response_hash": "ab2b8105ba446a1632b6403269140a11e2e4e0f5a818824c43daa14cb1122c7a",
+        "schema_version": 1,
+        "span_context": "read_status"
+      }
+    ],
+    "status": "completed"
+  },
+  "fixture_type": "agentflight.recruiter_demo",
+  "mode": "fixture_browsing",
+  "regression": {
+    "buggy": {
+      "assertion_passed": false,
+      "expected_latest_invoice": "INV-009",
+      "final_state_hash": "46ed10768172c49527d258e6862c460fc93b98aa3f202adf786f86b2a66f08a5",
+      "selected_invoice": "INV-001"
+    },
+    "fixed": {
+      "assertion_passed": true,
+      "expected_latest_invoice": "INV-009",
+      "final_state_hash": "deea7879cc10f7785fc9b4ea6a32cd0a6750bb78f5a265878fac04f286b79175",
+      "selected_invoice": "INV-009"
+    },
+    "regression_gate_passed": true
+  },
+  "schema_version": 1,
+  "source_run": {
+    "branch_id": "run_9c4e7074b8ed:main",
+    "events": [
+      {
+        "branch_id": "run_9c4e7074b8ed:main",
+        "event_id": "evt_2342b3efa7e240a0b00e119d915495ce",
+        "event_type": "run.started",
+        "node_name": "input",
+        "parent_span_id": null,
+        "payload": {
+          "graph_revision": "invoice-demo-v1",
+          "input": {
+            "customer_id": "C-104",
+            "evidence": [],
+            "question": "What is my latest invoice's payment status?"
+          }
+        },
+        "payload_hash": "baca2260ec6f51772a9406670b2ca19c5a1dc844dacb9bfdeceae15d8d114f3e",
+        "redaction_applied": false,
+        "run_id": "run_9c4e7074b8ed",
+        "schema_version": 1,
+        "sequence": 1,
+        "span_id": "d7416e2332bdb0b4",
+        "timestamp": "2026-12-14T21:15:11.279101Z",
+        "trace_id": "79bcb11b58c165c256a9861bdde75c4e"
+      },
+      {
+        "branch_id": "run_9c4e7074b8ed:main",
+        "event_id": "evt_7f2ea1bd5e854a6db121f8280c9f69d9",
+        "event_type": "tool.result",
+        "node_name": "get_customer",
+        "parent_span_id": "d7416e2332bdb0b4",
+        "payload": {
+          "graph_revision": "invoice-demo-v1",
+          "output": {
+            "customer": {
+              "id": "C-104",
+              "name": "Casey Example",
+              "tier": "standard"
+            },
+            "evidence": [
+              {
+                "customer_id": "C-104",
+                "result": {
+                  "id": "C-104",
+                  "name": "Casey Example",
+                  "tier": "standard"
+                },
+                "step": "customer.lookup"
+              }
+            ],
+            "tool_calls": [
+              {
+                "fingerprint": "dace15309ccbfc27a86d1160ee0e8c6bb36acb6a5bd6b830309c2206eccf987a",
+                "graph_revision": "invoice-demo-v1",
+                "kind": "tool",
+                "occurrence": 0,
+                "operation": "customer.lookup",
+                "overridden": false,
+                "provider": "agentflight.synthetic",
+                "request": {
+                  "arguments": {
+                    "customer_id": "C-104"
+                  },
+                  "response_schema": {
+                    "additionalProperties": false,
+                    "properties": {
+                      "id": {
+                        "type": "string"
+                      },
+                      "name": {
+                        "type": "string"
+                      },
+                      "tier": {
+                        "type": "string"
+                      }
+                    },
+                    "required": [
+                      "id",
+                      "name",
+                      "tier"
+                    ],
+                    "type": "object"
+                  },
+                  "tool_schema": {
+                    "additionalProperties": false,
+                    "properties": {
+                      "customer_id": {
+                        "const": "C-104",
+                        "type": "string"
+                      }
+                    },
+                    "required": [
+                      "customer_id"
+                    ],
+                    "type": "object"
+                  }
+                },
+                "response": {
+                  "id": "C-104",
+                  "name": "Casey Example",
+                  "tier": "standard"
+                },
+                "response_hash": "897f6530edcbe898ac74f9a33c78426a58dbb02bdc672bce1f7a556837080918",
+                "span_context": "get_customer"
+              }
+            ]
+          }
+        },
+        "payload_hash": "793dfec37a06499171552aa2fe79659617b5007fa2f17ff3639434f03d6460ca",
+        "redaction_applied": false,
+        "run_id": "run_9c4e7074b8ed",
+        "schema_version": 1,
+        "sequence": 2,
+        "span_id": "87c6227295522381",
+        "timestamp": "2026-12-14T21:15:11.283003Z",
+        "trace_id": "79bcb11b58c165c256a9861bdde75c4e"
+      },
+      {
+        "branch_id": "run_9c4e7074b8ed:main",
+        "event_id": "evt_d1d9020132cb4208a22a9bb3dbb05ee4",
+        "event_type": "checkpoint.saved",
+        "node_name": "get_customer",
+        "parent_span_id": "d7416e2332bdb0b4",
+        "payload": {
+          "checkpoint_id": "cp_69fa9d2e585e472b98ce26483866c7cc",
+          "graph_revision": "invoice-demo-v1",
+          "pending_node": "get_invoices",
+          "serializer_version": 1,
+          "state": {
+            "customer": {
+              "id": "C-104",
+              "name": "Casey Example",
+              "tier": "standard"
+            },
+            "customer_id": "C-104",
+            "evidence": [
+              {
+                "customer_id": "C-104",
+                "result": {
+                  "id": "C-104",
+                  "name": "Casey Example",
+                  "tier": "standard"
+                },
+                "step": "customer.lookup"
+              }
+            ],
+            "question": "What is my latest invoice's payment status?",
+            "tool_calls": [
+              {
+                "fingerprint": "dace15309ccbfc27a86d1160ee0e8c6bb36acb6a5bd6b830309c2206eccf987a",
+                "graph_revision": "invoice-demo-v1",
+                "kind": "tool",
+                "occurrence": 0,
+                "operation": "customer.lookup",
+                "overridden": false,
+                "provider": "agentflight.synthetic",
+                "request": {
+                  "arguments": {
+                    "customer_id": "C-104"
+                  },
+                  "response_schema": {
+                    "additionalProperties": false,
+                    "properties": {
+                      "id": {
+                        "type": "string"
+                      },
+                      "name": {
+                        "type": "string"
+                      },
+                      "tier": {
+                        "type": "string"
+                      }
+                    },
+                    "required": [
+                      "id",
+                      "name",
+                      "tier"
+                    ],
+                    "type": "object"
+                  },
+                  "tool_schema": {
+                    "additionalProperties": false,
+                    "properties": {
+                      "customer_id": {
+                        "const": "C-104",
+                        "type": "string"
+                      }
+                    },
+                    "required": [
+                      "customer_id"
+                    ],
+                    "type": "object"
+                  }
+                },
+                "response": {
+                  "id": "C-104",
+                  "name": "Casey Example",
+                  "tier": "standard"
+                },
+                "response_hash": "897f6530edcbe898ac74f9a33c78426a58dbb02bdc672bce1f7a556837080918",
+                "span_context": "get_customer"
+              }
+            ]
+          },
+          "state_hash": "3e6dddea7fa74b33956417c8cf59aafe972ffb5a6beba615194f3e25d1f5c6cc"
+        },
+        "payload_hash": "e4e522e9264206920728b3c2e1470064ff5ce5a2589c174daf6e3214035b050a",
+        "redaction_applied": false,
+        "run_id": "run_9c4e7074b8ed",
+        "schema_version": 1,
+        "sequence": 3,
+        "span_id": "87c6227295522381",
+        "timestamp": "2026-12-14T21:15:11.283335Z",
+        "trace_id": "79bcb11b58c165c256a9861bdde75c4e"
+      },
+      {
+        "branch_id": "run_9c4e7074b8ed:main",
+        "event_id": "evt_3f042ca828724dd9ba7ce0aafa6c9c60",
+        "event_type": "tool.result",
+        "node_name": "get_invoices",
+        "parent_span_id": "d7416e2332bdb0b4",
+        "payload": {
+          "graph_revision": "invoice-demo-v1",
+          "output": {
+            "evidence": [
+              {
+                "customer_id": "C-104",
+                "result": {
+                  "id": "C-104",
+                  "name": "Casey Example",
+                  "tier": "standard"
+                },
+                "step": "customer.lookup"
+              },
+              {
+                "customer_id": "C-104",
+                "result": [
+                  {
+                    "id": "INV-001",
+                    "issued_at": "2025-01-10",
+                    "payment_status": "paid",
+                    "total": 120.0
+                  },
+                  {
+                    "id": "INV-009",
+                    "issued_at": "2025-03-02",
+                    "payment_status": "pending",
+                    "total": 245.0
+                  }
+                ],
+                "step": "invoices.list"
+              }
+            ],
+            "invoices": [
+              {
+                "id": "INV-001",
+                "issued_at": "2025-01-10",
+                "payment_status": "paid",
+                "total": 120.0
+              },
+              {
+                "id": "INV-009",
+                "issued_at": "2025-03-02",
+                "payment_status": "pending",
+                "total": 245.0
+              }
+            ],
+            "tool_calls": [
+              {
+                "fingerprint": "dace15309ccbfc27a86d1160ee0e8c6bb36acb6a5bd6b830309c2206eccf987a",
+                "graph_revision": "invoice-demo-v1",
+                "kind": "tool",
+                "occurrence": 0,
+                "operation": "customer.lookup",
+                "overridden": false,
+                "provider": "agentflight.synthetic",
+                "request": {
+                  "arguments": {
+                    "customer_id": "C-104"
+                  },
+                  "response_schema": {
+                    "additionalProperties": false,
+                    "properties": {
+                      "id": {
+                        "type": "string"
+                      },
+                      "name": {
+                        "type": "string"
+                      },
+                      "tier": {
+                        "type": "string"
+                      }
+                    },
+                    "required": [
+                      "id",
+                      "name",
+                      "tier"
+                    ],
+                    "type": "object"
+                  },
+                  "tool_schema": {
+                    "additionalProperties": false,
+                    "properties": {
+                      "customer_id": {
+                        "const": "C-104",
+                        "type": "string"
+                      }
+                    },
+                    "required": [
+                      "customer_id"
+                    ],
+                    "type": "object"
+                  }
+                },
+                "response": {
+                  "id": "C-104",
+                  "name": "Casey Example",
+                  "tier": "standard"
+                },
+                "response_hash": "897f6530edcbe898ac74f9a33c78426a58dbb02bdc672bce1f7a556837080918",
+                "span_context": "get_customer"
+              },
+              {
+                "fingerprint": "9fec733f8e51227c0a26f03ff6ce1dd07093505c0ba3e79580bb9f9398881495",
+                "graph_revision": "invoice-demo-v1",
+                "kind": "tool",
+                "occurrence": 0,
+                "operation": "invoices.list",
+                "overridden": false,
+                "provider": "agentflight.synthetic",
+                "request": {
+                  "arguments": {
+                    "customer_id": "C-104"
+                  },
+                  "response_schema": {
+                    "items": {
+                      "additionalProperties": false,
+                      "properties": {
+                        "id": {
+                          "pattern": "^INV-[0-9]{3}$",
+                          "type": "string"
+                        },
+                        "issued_at": {
+                          "format": "date",
+                          "type": "string"
+                        },
+                        "payment_status": {
+                          "enum": [
+                            "paid",
+                            "pending",
+                            "failed"
+                          ]
+                        },
+                        "total": {
+                          "exclusiveMinimum": 0,
+                          "type": "number"
+                        }
+                      },
+                      "required": [
+                        "id",
+                        "issued_at",
+                        "payment_status",
+                        "total"
+                      ],
+                      "type": "object"
+                    },
+                    "type": "array"
+                  },
+                  "tool_schema": {
+                    "additionalProperties": false,
+                    "properties": {
+                      "customer_id": {
+                        "const": "C-104",
+                        "type": "string"
+                      }
+                    },
+                    "required": [
+                      "customer_id"
+                    ],
+                    "type": "object"
+                  }
+                },
+                "response": [
+                  {
+                    "id": "INV-001",
+                    "issued_at": "2025-01-10",
+                    "payment_status": "paid",
+                    "total": 120.0
+                  },
+                  {
+                    "id": "INV-009",
+                    "issued_at": "2025-03-02",
+                    "payment_status": "pending",
+                    "total": 245.0
+                  }
+                ],
+                "response_hash": "9813c2dca0f980fecc59278b67b6bdb210693eae13a83b251bd28ca7e3122c28",
+                "span_context": "get_invoices"
+              }
+            ]
+          }
+        },
+        "payload_hash": "5ad5e734b69436424dc8db419201c92a022b93ea5fa5ce38f3ee788f677f0161",
+        "redaction_applied": false,
+        "run_id": "run_9c4e7074b8ed",
+        "schema_version": 1,
+        "sequence": 4,
+        "span_id": "009ebd1f9654b0a9",
+        "timestamp": "2026-12-14T21:15:11.284048Z",
+        "trace_id": "79bcb11b58c165c256a9861bdde75c4e"
+      },
+      {
+        "branch_id": "run_9c4e7074b8ed:main",
+        "event_id": "evt_94b118e575f3490ea75cbd12c7f0f4a3",
+        "event_type": "checkpoint.saved",
+        "node_name": "get_invoices",
+        "parent_span_id": "d7416e2332bdb0b4",
+        "payload": {
+          "checkpoint_id": "cp_f696447a0d214a9dba2be2e044d19f06",
+          "graph_revision": "invoice-demo-v1",
+          "pending_node": "select_invoice",
+          "serializer_version": 1,
+          "state": {
+            "customer": {
+              "id": "C-104",
+              "name": "Casey Example",
+              "tier": "standard"
+            },
+            "customer_id": "C-104",
+            "evidence": [
+              {
+                "customer_id": "C-104",
+                "result": {
+                  "id": "C-104",
+                  "name": "Casey Example",
+                  "tier": "standard"
+                },
+                "step": "customer.lookup"
+              },
+              {
+                "customer_id": "C-104",
+                "result": [
+                  {
+                    "id": "INV-001",
+                    "issued_at": "2025-01-10",
+                    "payment_status": "paid",
+                    "total": 120.0
+                  },
+                  {
+                    "id": "INV-009",
+                    "issued_at": "2025-03-02",
+                    "payment_status": "pending",
+                    "total": 245.0
+                  }
+                ],
+                "step": "invoices.list"
+              }
+            ],
+            "invoices": [
+              {
+                "id": "INV-001",
+                "issued_at": "2025-01-10",
+                "payment_status": "paid",
+                "total": 120.0
+              },
+              {
+                "id": "INV-009",
+                "issued_at": "2025-03-02",
+                "payment_status": "pending",
+                "total": 245.0
+              }
+            ],
+            "question": "What is my latest invoice's payment status?",
+            "tool_calls": [
+              {
+                "fingerprint": "dace15309ccbfc27a86d1160ee0e8c6bb36acb6a5bd6b830309c2206eccf987a",
+                "graph_revision": "invoice-demo-v1",
+                "kind": "tool",
+                "occurrence": 0,
+                "operation": "customer.lookup",
+                "overridden": false,
+                "provider": "agentflight.synthetic",
+                "request": {
+                  "arguments": {
+                    "customer_id": "C-104"
+                  },
+                  "response_schema": {
+                    "additionalProperties": false,
+                    "properties": {
+                      "id": {
+                        "type": "string"
+                      },
+                      "name": {
+                        "type": "string"
+                      },
+                      "tier": {
+                        "type": "string"
+                      }
+                    },
+                    "required": [
+                      "id",
+                      "name",
+                      "tier"
+                    ],
+                    "type": "object"
+                  },
+                  "tool_schema": {
+                    "additionalProperties": false,
+                    "properties": {
+                      "customer_id": {
+                        "const": "C-104",
+                        "type": "string"
+                      }
+                    },
+                    "required": [
+                      "customer_id"
+                    ],
+                    "type": "object"
+                  }
+                },
+                "response": {
+                  "id": "C-104",
+                  "name": "Casey Example",
+                  "tier": "standard"
+                },
+                "response_hash": "897f6530edcbe898ac74f9a33c78426a58dbb02bdc672bce1f7a556837080918",
+                "span_context": "get_customer"
+              },
+              {
+                "fingerprint": "9fec733f8e51227c0a26f03ff6ce1dd07093505c0ba3e79580bb9f9398881495",
+                "graph_revision": "invoice-demo-v1",
+                "kind": "tool",
+                "occurrence": 0,
+                "operation": "invoices.list",
+                "overridden": false,
+                "provider": "agentflight.synthetic",
+                "request": {
+                  "arguments": {
+                    "customer_id": "C-104"
+                  },
+                  "response_schema": {
+                    "items": {
+                      "additionalProperties": false,
+                      "properties": {
+                        "id": {
+                          "pattern": "^INV-[0-9]{3}$",
+                          "type": "string"
+                        },
+                        "issued_at": {
+                          "format": "date",
+                          "type": "string"
+                        },
+                        "payment_status": {
+                          "enum": [
+                            "paid",
+                            "pending",
+                            "failed"
+                          ]
+                        },
+                        "total": {
+                          "exclusiveMinimum": 0,
+                          "type": "number"
+                        }
+                      },
+                      "required": [
+                        "id",
+                        "issued_at",
+                        "payment_status",
+                        "total"
+                      ],
+                      "type": "object"
+                    },
+                    "type": "array"
+                  },
+                  "tool_schema": {
+                    "additionalProperties": false,
+                    "properties": {
+                      "customer_id": {
+                        "const": "C-104",
+                        "type": "string"
+                      }
+                    },
+                    "required": [
+                      "customer_id"
+                    ],
+                    "type": "object"
+                  }
+                },
+                "response": [
+                  {
+                    "id": "INV-001",
+                    "issued_at": "2025-01-10",
+                    "payment_status": "paid",
+                    "total": 120.0
+                  },
+                  {
+                    "id": "INV-009",
+                    "issued_at": "2025-03-02",
+                    "payment_status": "pending",
+                    "total": 245.0
+                  }
+                ],
+                "response_hash": "9813c2dca0f980fecc59278b67b6bdb210693eae13a83b251bd28ca7e3122c28",
+                "span_context": "get_invoices"
+              }
+            ]
+          },
+          "state_hash": "a28641e2f18d2dbfee7c9bbb5a39c10e09988a56e884cffbfa0eaaf5c4a07aaa"
+        },
+        "payload_hash": "b97c802e389d37a5714f0dca2cfdb1a2d6809f828f1a283a8bb42f4b69bec0b6",
+        "redaction_applied": false,
+        "run_id": "run_9c4e7074b8ed",
+        "schema_version": 1,
+        "sequence": 5,
+        "span_id": "009ebd1f9654b0a9",
+        "timestamp": "2026-12-14T21:15:11.284708Z",
+        "trace_id": "79bcb11b58c165c256a9861bdde75c4e"
+      },
+      {
+        "branch_id": "run_9c4e7074b8ed:main",
+        "event_id": "evt_37c967020d4a4092af1450730d2536c8",
+        "event_type": "agent.decision",
+        "node_name": "select_invoice",
+        "parent_span_id": "d7416e2332bdb0b4",
+        "payload": {
+          "graph_revision": "invoice-demo-v1",
+          "output": {
+            "evidence": [
+              {
+                "customer_id": "C-104",
+                "result": {
+                  "id": "C-104",
+                  "name": "Casey Example",
+                  "tier": "standard"
+                },
+                "step": "customer.lookup"
+              },
+              {
+                "customer_id": "C-104",
+                "result": [
+                  {
+                    "id": "INV-001",
+                    "issued_at": "2025-01-10",
+                    "payment_status": "paid",
+                    "total": 120.0
+                  },
+                  {
+                    "id": "INV-009",
+                    "issued_at": "2025-03-02",
+                    "payment_status": "pending",
+                    "total": 245.0
+                  }
+                ],
+                "step": "invoices.list"
+              },
+              {
+                "policy": "first item",
+                "selected": "INV-001",
+                "step": "invoice.select"
+              }
+            ],
+            "selected_invoice": {
+              "id": "INV-001",
+              "issued_at": "2025-01-10",
+              "payment_status": "paid",
+              "total": 120.0
+            }
+          }
+        },
+        "payload_hash": "124d58bc6e774c83b7cd008c780d4f4fc974d9a73e2562e787a042960d8ad8fc",
+        "redaction_applied": false,
+        "run_id": "run_9c4e7074b8ed",
+        "schema_version": 1,
+        "sequence": 6,
+        "span_id": "ed336437d3526364",
+        "timestamp": "2026-12-14T21:15:11.285122Z",
+        "trace_id": "79bcb11b58c165c256a9861bdde75c4e"
+      },
+      {
+        "branch_id": "run_9c4e7074b8ed:main",
+        "event_id": "evt_5a613204200e4596b319f7a1bfa236c3",
+        "event_type": "checkpoint.saved",
+        "node_name": "select_invoice",
+        "parent_span_id": "d7416e2332bdb0b4",
+        "payload": {
+          "checkpoint_id": "cp_c0be8f338c7e4696952487cebcf68fea",
+          "graph_revision": "invoice-demo-v1",
+          "pending_node": "read_status",
+          "serializer_version": 1,
+          "state": {
+            "customer": {
+              "id": "C-104",
+              "name": "Casey Example",
+              "tier": "standard"
+            },
+            "customer_id": "C-104",
+            "evidence": [
+              {
+                "customer_id": "C-104",
+                "result": {
+                  "id": "C-104",
+                  "name": "Casey Example",
+                  "tier": "standard"
+                },
+                "step": "customer.lookup"
+              },
+              {
+                "customer_id": "C-104",
+                "result": [
+                  {
+                    "id": "INV-001",
+                    "issued_at": "2025-01-10",
+                    "payment_status": "paid",
+                    "total": 120.0
+                  },
+                  {
+                    "id": "INV-009",
+                    "issued_at": "2025-03-02",
+                    "payment_status": "pending",
+                    "total": 245.0
+                  }
+                ],
+                "step": "invoices.list"
+              },
+              {
+                "policy": "first item",
+                "selected": "INV-001",
+                "step": "invoice.select"
+              }
+            ],
+            "invoices": [
+              {
+                "id": "INV-001",
+                "issued_at": "2025-01-10",
+                "payment_status": "paid",
+                "total": 120.0
+              },
+              {
+                "id": "INV-009",
+                "issued_at": "2025-03-02",
+                "payment_status": "pending",
+                "total": 245.0
+              }
+            ],
+            "question": "What is my latest invoice's payment status?",
+            "selected_invoice": {
+              "id": "INV-001",
+              "issued_at": "2025-01-10",
+              "payment_status": "paid",
+              "total": 120.0
+            },
+            "tool_calls": [
+              {
+                "fingerprint": "dace15309ccbfc27a86d1160ee0e8c6bb36acb6a5bd6b830309c2206eccf987a",
+                "graph_revision": "invoice-demo-v1",
+                "kind": "tool",
+                "occurrence": 0,
+                "operation": "customer.lookup",
+                "overridden": false,
+                "provider": "agentflight.synthetic",
+                "request": {
+                  "arguments": {
+                    "customer_id": "C-104"
+                  },
+                  "response_schema": {
+                    "additionalProperties": false,
+                    "properties": {
+                      "id": {
+                        "type": "string"
+                      },
+                      "name": {
+                        "type": "string"
+                      },
+                      "tier": {
+                        "type": "string"
+                      }
+                    },
+                    "required": [
+                      "id",
+                      "name",
+                      "tier"
+                    ],
+                    "type": "object"
+                  },
+                  "tool_schema": {
+                    "additionalProperties": false,
+                    "properties": {
+                      "customer_id": {
+                        "const": "C-104",
+                        "type": "string"
+                      }
+                    },
+                    "required": [
+                      "customer_id"
+                    ],
+                    "type": "object"
+                  }
+                },
+                "response": {
+                  "id": "C-104",
+                  "name": "Casey Example",
+                  "tier": "standard"
+                },
+                "response_hash": "897f6530edcbe898ac74f9a33c78426a58dbb02bdc672bce1f7a556837080918",
+                "span_context": "get_customer"
+              },
+              {
+                "fingerprint": "9fec733f8e51227c0a26f03ff6ce1dd07093505c0ba3e79580bb9f9398881495",
+                "graph_revision": "invoice-demo-v1",
+                "kind": "tool",
+                "occurrence": 0,
+                "operation": "invoices.list",
+                "overridden": false,
+                "provider": "agentflight.synthetic",
+                "request": {
+                  "arguments": {
+                    "customer_id": "C-104"
+                  },
+                  "response_schema": {
+                    "items": {
+                      "additionalProperties": false,
+                      "properties": {
+                        "id": {
+                          "pattern": "^INV-[0-9]{3}$",
+                          "type": "string"
+                        },
+                        "issued_at": {
+                          "format": "date",
+                          "type": "string"
+                        },
+                        "payment_status": {
+                          "enum": [
+                            "paid",
+                            "pending",
+                            "failed"
+                          ]
+                        },
+                        "total": {
+                          "exclusiveMinimum": 0,
+                          "type": "number"
+                        }
+                      },
+                      "required": [
+                        "id",
+                        "issued_at",
+                        "payment_status",
+                        "total"
+                      ],
+                      "type": "object"
+                    },
+                    "type": "array"
+                  },
+                  "tool_schema": {
+                    "additionalProperties": false,
+                    "properties": {
+                      "customer_id": {
+                        "const": "C-104",
+                        "type": "string"
+                      }
+                    },
+                    "required": [
+                      "customer_id"
+                    ],
+                    "type": "object"
+                  }
+                },
+                "response": [
+                  {
+                    "id": "INV-001",
+                    "issued_at": "2025-01-10",
+                    "payment_status": "paid",
+                    "total": 120.0
+                  },
+                  {
+                    "id": "INV-009",
+                    "issued_at": "2025-03-02",
+                    "payment_status": "pending",
+                    "total": 245.0
+                  }
+                ],
+                "response_hash": "9813c2dca0f980fecc59278b67b6bdb210693eae13a83b251bd28ca7e3122c28",
+                "span_context": "get_invoices"
+              }
+            ]
+          },
+          "state_hash": "7607ca8176cee7438a46815d31346c15bdd3ac582323b66f3cb18f45a40eda58"
+        },
+        "payload_hash": "42da9ea100dbcec2591fcd5c5cd6138130ea3f1aca6d44a90c5fc19ee15ae065",
+        "redaction_applied": false,
+        "run_id": "run_9c4e7074b8ed",
+        "schema_version": 1,
+        "sequence": 7,
+        "span_id": "ed336437d3526364",
+        "timestamp": "2026-12-14T21:15:11.285724Z",
+        "trace_id": "79bcb11b58c165c256a9861bdde75c4e"
+      },
+      {
+        "branch_id": "run_9c4e7074b8ed:main",
+        "event_id": "evt_b60eb2f1621b442dbe4a4d94109feda8",
+        "event_type": "tool.result",
+        "node_name": "read_status",
+        "parent_span_id": "d7416e2332bdb0b4",
+        "payload": {
+          "graph_revision": "invoice-demo-v1",
+          "output": {
+            "evidence": [
+              {
+                "customer_id": "C-104",
+                "result": {
+                  "id": "C-104",
+                  "name": "Casey Example",
+                  "tier": "standard"
+                },
+                "step": "customer.lookup"
+              },
+              {
+                "customer_id": "C-104",
+                "result": [
+                  {
+                    "id": "INV-001",
+                    "issued_at": "2025-01-10",
+                    "payment_status": "paid",
+                    "total": 120.0
+                  },
+                  {
+                    "id": "INV-009",
+                    "issued_at": "2025-03-02",
+                    "payment_status": "pending",
+                    "total": 245.0
+                  }
+                ],
+                "step": "invoices.list"
+              },
+              {
+                "policy": "first item",
+                "selected": "INV-001",
+                "step": "invoice.select"
+              },
+              {
+                "invoice_id": "INV-001",
+                "status": "paid",
+                "step": "invoice.status"
+              }
+            ],
+            "payment_status": "paid",
+            "tool_calls": [
+              {
+                "fingerprint": "dace15309ccbfc27a86d1160ee0e8c6bb36acb6a5bd6b830309c2206eccf987a",
+                "graph_revision": "invoice-demo-v1",
+                "kind": "tool",
+                "occurrence": 0,
+                "operation": "customer.lookup",
+                "overridden": false,
+                "provider": "agentflight.synthetic",
+                "request": {
+                  "arguments": {
+                    "customer_id": "C-104"
+                  },
+                  "response_schema": {
+                    "additionalProperties": false,
+                    "properties": {
+                      "id": {
+                        "type": "string"
+                      },
+                      "name": {
+                        "type": "string"
+                      },
+                      "tier": {
+                        "type": "string"
+                      }
+                    },
+                    "required": [
+                      "id",
+                      "name",
+                      "tier"
+                    ],
+                    "type": "object"
+                  },
+                  "tool_schema": {
+                    "additionalProperties": false,
+                    "properties": {
+                      "customer_id": {
+                        "const": "C-104",
+                        "type": "string"
+                      }
+                    },
+                    "required": [
+                      "customer_id"
+                    ],
+                    "type": "object"
+                  }
+                },
+                "response": {
+                  "id": "C-104",
+                  "name": "Casey Example",
+                  "tier": "standard"
+                },
+                "response_hash": "897f6530edcbe898ac74f9a33c78426a58dbb02bdc672bce1f7a556837080918",
+                "span_context": "get_customer"
+              },
+              {
+                "fingerprint": "9fec733f8e51227c0a26f03ff6ce1dd07093505c0ba3e79580bb9f9398881495",
+                "graph_revision": "invoice-demo-v1",
+                "kind": "tool",
+                "occurrence": 0,
+                "operation": "invoices.list",
+                "overridden": false,
+                "provider": "agentflight.synthetic",
+                "request": {
+                  "arguments": {
+                    "customer_id": "C-104"
+                  },
+                  "response_schema": {
+                    "items": {
+                      "additionalProperties": false,
+                      "properties": {
+                        "id": {
+                          "pattern": "^INV-[0-9]{3}$",
+                          "type": "string"
+                        },
+                        "issued_at": {
+                          "format": "date",
+                          "type": "string"
+                        },
+                        "payment_status": {
+                          "enum": [
+                            "paid",
+                            "pending",
+                            "failed"
+                          ]
+                        },
+                        "total": {
+                          "exclusiveMinimum": 0,
+                          "type": "number"
+                        }
+                      },
+                      "required": [
+                        "id",
+                        "issued_at",
+                        "payment_status",
+                        "total"
+                      ],
+                      "type": "object"
+                    },
+                    "type": "array"
+                  },
+                  "tool_schema": {
+                    "additionalProperties": false,
+                    "properties": {
+                      "customer_id": {
+                        "const": "C-104",
+                        "type": "string"
+                      }
+                    },
+                    "required": [
+                      "customer_id"
+                    ],
+                    "type": "object"
+                  }
+                },
+                "response": [
+                  {
+                    "id": "INV-001",
+                    "issued_at": "2025-01-10",
+                    "payment_status": "paid",
+                    "total": 120.0
+                  },
+                  {
+                    "id": "INV-009",
+                    "issued_at": "2025-03-02",
+                    "payment_status": "pending",
+                    "total": 245.0
+                  }
+                ],
+                "response_hash": "9813c2dca0f980fecc59278b67b6bdb210693eae13a83b251bd28ca7e3122c28",
+                "span_context": "get_invoices"
+              },
+              {
+                "fingerprint": "ae1538f2429317ed9b9cc084741ec02fee6d9b436a82e7977ae8dab240f090fc",
+                "graph_revision": "invoice-demo-v1",
+                "kind": "tool",
+                "occurrence": 0,
+                "operation": "invoice.status",
+                "overridden": false,
+                "provider": "agentflight.synthetic",
+                "request": {
+                  "arguments": {
+                    "invoice_id": "INV-001"
+                  },
+                  "response_schema": {
+                    "additionalProperties": false,
+                    "properties": {
+                      "payment_status": {
+                        "enum": [
+                          "paid",
+                          "pending",
+                          "failed"
+                        ]
+                      }
+                    },
+                    "required": [
+                      "payment_status"
+                    ],
+                    "type": "object"
+                  },
+                  "tool_schema": {
+                    "additionalProperties": false,
+                    "properties": {
+                      "invoice_id": {
+                        "pattern": "^INV-[0-9]{3}$",
+                        "type": "string"
+                      }
+                    },
+                    "required": [
+                      "invoice_id"
+                    ],
+                    "type": "object"
+                  }
+                },
+                "response": {
+                  "payment_status": "paid"
+                },
+                "response_hash": "62be0f405bb2978215d3238c16d11722ee79de42db7ea7446882258c317fad67",
+                "span_context": "read_status"
+              }
+            ]
+          }
+        },
+        "payload_hash": "07117bdbcefa726b865ebc7f95b81ac4cd0ae328f4daeeab633d186b30a2d501",
+        "redaction_applied": false,
+        "run_id": "run_9c4e7074b8ed",
+        "schema_version": 1,
+        "sequence": 8,
+        "span_id": "6c917878953c480b",
+        "timestamp": "2026-12-14T21:15:11.286517Z",
+        "trace_id": "79bcb11b58c165c256a9861bdde75c4e"
+      },
+      {
+        "branch_id": "run_9c4e7074b8ed:main",
+        "event_id": "evt_eb17517a64ac46f1b63fd6c92c0c3052",
+        "event_type": "checkpoint.saved",
+        "node_name": "read_status",
+        "parent_span_id": "d7416e2332bdb0b4",
+        "payload": {
+          "checkpoint_id": "cp_186df2a4e748439cb37fbed73ece29ff",
+          "graph_revision": "invoice-demo-v1",
+          "pending_node": "format_answer",
+          "serializer_version": 1,
+          "state": {
+            "customer": {
+              "id": "C-104",
+              "name": "Casey Example",
+              "tier": "standard"
+            },
+            "customer_id": "C-104",
+            "evidence": [
+              {
+                "customer_id": "C-104",
+                "result": {
+                  "id": "C-104",
+                  "name": "Casey Example",
+                  "tier": "standard"
+                },
+                "step": "customer.lookup"
+              },
+              {
+                "customer_id": "C-104",
+                "result": [
+                  {
+                    "id": "INV-001",
+                    "issued_at": "2025-01-10",
+                    "payment_status": "paid",
+                    "total": 120.0
+                  },
+                  {
+                    "id": "INV-009",
+                    "issued_at": "2025-03-02",
+                    "payment_status": "pending",
+                    "total": 245.0
+                  }
+                ],
+                "step": "invoices.list"
+              },
+              {
+                "policy": "first item",
+                "selected": "INV-001",
+                "step": "invoice.select"
+              },
+              {
+                "invoice_id": "INV-001",
+                "status": "paid",
+                "step": "invoice.status"
+              }
+            ],
+            "invoices": [
+              {
+                "id": "INV-001",
+                "issued_at": "2025-01-10",
+                "payment_status": "paid",
+                "total": 120.0
+              },
+              {
+                "id": "INV-009",
+                "issued_at": "2025-03-02",
+                "payment_status": "pending",
+                "total": 245.0
+              }
+            ],
+            "payment_status": "paid",
+            "question": "What is my latest invoice's payment status?",
+            "selected_invoice": {
+              "id": "INV-001",
+              "issued_at": "2025-01-10",
+              "payment_status": "paid",
+              "total": 120.0
+            },
+            "tool_calls": [
+              {
+                "fingerprint": "dace15309ccbfc27a86d1160ee0e8c6bb36acb6a5bd6b830309c2206eccf987a",
+                "graph_revision": "invoice-demo-v1",
+                "kind": "tool",
+                "occurrence": 0,
+                "operation": "customer.lookup",
+                "overridden": false,
+                "provider": "agentflight.synthetic",
+                "request": {
+                  "arguments": {
+                    "customer_id": "C-104"
+                  },
+                  "response_schema": {
+                    "additionalProperties": false,
+                    "properties": {
+                      "id": {
+                        "type": "string"
+                      },
+                      "name": {
+                        "type": "string"
+                      },
+                      "tier": {
+                        "type": "string"
+                      }
+                    },
+                    "required": [
+                      "id",
+                      "name",
+                      "tier"
+                    ],
+                    "type": "object"
+                  },
+                  "tool_schema": {
+                    "additionalProperties": false,
+                    "properties": {
+                      "customer_id": {
+                        "const": "C-104",
+                        "type": "string"
+                      }
+                    },
+                    "required": [
+                      "customer_id"
+                    ],
+                    "type": "object"
+                  }
+                },
+                "response": {
+                  "id": "C-104",
+                  "name": "Casey Example",
+                  "tier": "standard"
+                },
+                "response_hash": "897f6530edcbe898ac74f9a33c78426a58dbb02bdc672bce1f7a556837080918",
+                "span_context": "get_customer"
+              },
+              {
+                "fingerprint": "9fec733f8e51227c0a26f03ff6ce1dd07093505c0ba3e79580bb9f9398881495",
+                "graph_revision": "invoice-demo-v1",
+                "kind": "tool",
+                "occurrence": 0,
+                "operation": "invoices.list",
+                "overridden": false,
+                "provider": "agentflight.synthetic",
+                "request": {
+                  "arguments": {
+                    "customer_id": "C-104"
+                  },
+                  "response_schema": {
+                    "items": {
+                      "additionalProperties": false,
+                      "properties": {
+                        "id": {
+                          "pattern": "^INV-[0-9]{3}$",
+                          "type": "string"
+                        },
+                        "issued_at": {
+                          "format": "date",
+                          "type": "string"
+                        },
+                        "payment_status": {
+                          "enum": [
+                            "paid",
+                            "pending",
+                            "failed"
+                          ]
+                        },
+                        "total": {
+                          "exclusiveMinimum": 0,
+                          "type": "number"
+                        }
+                      },
+                      "required": [
+                        "id",
+                        "issued_at",
+                        "payment_status",
+                        "total"
+                      ],
+                      "type": "object"
+                    },
+                    "type": "array"
+                  },
+                  "tool_schema": {
+                    "additionalProperties": false,
+                    "properties": {
+                      "customer_id": {
+                        "const": "C-104",
+                        "type": "string"
+                      }
+                    },
+                    "required": [
+                      "customer_id"
+                    ],
+                    "type": "object"
+                  }
+                },
+                "response": [
+                  {
+                    "id": "INV-001",
+                    "issued_at": "2025-01-10",
+                    "payment_status": "paid",
+                    "total": 120.0
+                  },
+                  {
+                    "id": "INV-009",
+                    "issued_at": "2025-03-02",
+                    "payment_status": "pending",
+                    "total": 245.0
+                  }
+                ],
+                "response_hash": "9813c2dca0f980fecc59278b67b6bdb210693eae13a83b251bd28ca7e3122c28",
+                "span_context": "get_invoices"
+              },
+              {
+                "fingerprint": "ae1538f2429317ed9b9cc084741ec02fee6d9b436a82e7977ae8dab240f090fc",
+                "graph_revision": "invoice-demo-v1",
+                "kind": "tool",
+                "occurrence": 0,
+                "operation": "invoice.status",
+                "overridden": false,
+                "provider": "agentflight.synthetic",
+                "request": {
+                  "arguments": {
+                    "invoice_id": "INV-001"
+                  },
+                  "response_schema": {
+                    "additionalProperties": false,
+                    "properties": {
+                      "payment_status": {
+                        "enum": [
+                          "paid",
+                          "pending",
+                          "failed"
+                        ]
+                      }
+                    },
+                    "required": [
+                      "payment_status"
+                    ],
+                    "type": "object"
+                  },
+                  "tool_schema": {
+                    "additionalProperties": false,
+                    "properties": {
+                      "invoice_id": {
+                        "pattern": "^INV-[0-9]{3}$",
+                        "type": "string"
+                      }
+                    },
+                    "required": [
+                      "invoice_id"
+                    ],
+                    "type": "object"
+                  }
+                },
+                "response": {
+                  "payment_status": "paid"
+                },
+                "response_hash": "62be0f405bb2978215d3238c16d11722ee79de42db7ea7446882258c317fad67",
+                "span_context": "read_status"
+              }
+            ]
+          },
+          "state_hash": "932ff2c59a13b41c40529f52148b40f90231828b6460c5585bac1fd3e59ba5fe"
+        },
+        "payload_hash": "2268deebd7929c31c232ef49f7a2ef3868e0ff46441b4159989a66095ed6dcac",
+        "redaction_applied": false,
+        "run_id": "run_9c4e7074b8ed",
+        "schema_version": 1,
+        "sequence": 9,
+        "span_id": "6c917878953c480b",
+        "timestamp": "2026-12-14T21:15:11.287398Z",
+        "trace_id": "79bcb11b58c165c256a9861bdde75c4e"
+      },
+      {
+        "branch_id": "run_9c4e7074b8ed:main",
+        "event_id": "evt_56af6fd67d6740e0aab5409efd3c46c1",
+        "event_type": "agent.output",
+        "node_name": "format_answer",
+        "parent_span_id": "d7416e2332bdb0b4",
+        "payload": {
+          "graph_revision": "invoice-demo-v1",
+          "output": {
+            "answer": "Invoice INV-001 issued 2025-01-10 is paid.",
+            "evidence": [
+              {
+                "customer_id": "C-104",
+                "result": {
+                  "id": "C-104",
+                  "name": "Casey Example",
+                  "tier": "standard"
+                },
+                "step": "customer.lookup"
+              },
+              {
+                "customer_id": "C-104",
+                "result": [
+                  {
+                    "id": "INV-001",
+                    "issued_at": "2025-01-10",
+                    "payment_status": "paid",
+                    "total": 120.0
+                  },
+                  {
+                    "id": "INV-009",
+                    "issued_at": "2025-03-02",
+                    "payment_status": "pending",
+                    "total": 245.0
+                  }
+                ],
+                "step": "invoices.list"
+              },
+              {
+                "policy": "first item",
+                "selected": "INV-001",
+                "step": "invoice.select"
+              },
+              {
+                "invoice_id": "INV-001",
+                "status": "paid",
+                "step": "invoice.status"
+              },
+              {
+                "answer": "Invoice INV-001 issued 2025-01-10 is paid.",
+                "step": "answer.format"
+              }
+            ]
+          }
+        },
+        "payload_hash": "bbe8df7bb3b2c21c77363a02a00d6cf7e46c0a1ea4c86934e700e46dacc6d5c9",
+        "redaction_applied": false,
+        "run_id": "run_9c4e7074b8ed",
+        "schema_version": 1,
+        "sequence": 10,
+        "span_id": "8392035293fd5971",
+        "timestamp": "2026-12-14T21:15:11.287816Z",
+        "trace_id": "79bcb11b58c165c256a9861bdde75c4e"
+      },
+      {
+        "branch_id": "run_9c4e7074b8ed:main",
+        "event_id": "evt_f69b4f22b44b45ce989902019500f8b1",
+        "event_type": "run.completed",
+        "node_name": "output",
+        "parent_span_id": null,
+        "payload": {
+          "final_state": {
+            "answer": "Invoice INV-001 issued 2025-01-10 is paid.",
+            "customer": {
+              "id": "C-104",
+              "name": "Casey Example",
+              "tier": "standard"
+            },
+            "customer_id": "C-104",
+            "evidence": [
+              {
+                "customer_id": "C-104",
+                "result": {
+                  "id": "C-104",
+                  "name": "Casey Example",
+                  "tier": "standard"
+                },
+                "step": "customer.lookup"
+              },
+              {
+                "customer_id": "C-104",
+                "result": [
+                  {
+                    "id": "INV-001",
+                    "issued_at": "2025-01-10",
+                    "payment_status": "paid",
+                    "total": 120.0
+                  },
+                  {
+                    "id": "INV-009",
+                    "issued_at": "2025-03-02",
+                    "payment_status": "pending",
+                    "total": 245.0
+                  }
+                ],
+                "step": "invoices.list"
+              },
+              {
+                "policy": "first item",
+                "selected": "INV-001",
+                "step": "invoice.select"
+              },
+              {
+                "invoice_id": "INV-001",
+                "status": "paid",
+                "step": "invoice.status"
+              },
+              {
+                "answer": "Invoice INV-001 issued 2025-01-10 is paid.",
+                "step": "answer.format"
+              }
+            ],
+            "invoices": [
+              {
+                "id": "INV-001",
+                "issued_at": "2025-01-10",
+                "payment_status": "paid",
+                "total": 120.0
+              },
+              {
+                "id": "INV-009",
+                "issued_at": "2025-03-02",
+                "payment_status": "pending",
+                "total": 245.0
+              }
+            ],
+            "payment_status": "paid",
+            "question": "What is my latest invoice's payment status?",
+            "selected_invoice": {
+              "id": "INV-001",
+              "issued_at": "2025-01-10",
+              "payment_status": "paid",
+              "total": 120.0
+            },
+            "tool_calls": [
+              {
+                "fingerprint": "dace15309ccbfc27a86d1160ee0e8c6bb36acb6a5bd6b830309c2206eccf987a",
+                "graph_revision": "invoice-demo-v1",
+                "kind": "tool",
+                "occurrence": 0,
+                "operation": "customer.lookup",
+                "overridden": false,
+                "provider": "agentflight.synthetic",
+                "request": {
+                  "arguments": {
+                    "customer_id": "C-104"
+                  },
+                  "response_schema": {
+                    "additionalProperties": false,
+                    "properties": {
+                      "id": {
+                        "type": "string"
+                      },
+                      "name": {
+                        "type": "string"
+                      },
+                      "tier": {
+                        "type": "string"
+                      }
+                    },
+                    "required": [
+                      "id",
+                      "name",
+                      "tier"
+                    ],
+                    "type": "object"
+                  },
+                  "tool_schema": {
+                    "additionalProperties": false,
+                    "properties": {
+                      "customer_id": {
+                        "const": "C-104",
+                        "type": "string"
+                      }
+                    },
+                    "required": [
+                      "customer_id"
+                    ],
+                    "type": "object"
+                  }
+                },
+                "response": {
+                  "id": "C-104",
+                  "name": "Casey Example",
+                  "tier": "standard"
+                },
+                "response_hash": "897f6530edcbe898ac74f9a33c78426a58dbb02bdc672bce1f7a556837080918",
+                "span_context": "get_customer"
+              },
+              {
+                "fingerprint": "9fec733f8e51227c0a26f03ff6ce1dd07093505c0ba3e79580bb9f9398881495",
+                "graph_revision": "invoice-demo-v1",
+                "kind": "tool",
+                "occurrence": 0,
+                "operation": "invoices.list",
+                "overridden": false,
+                "provider": "agentflight.synthetic",
+                "request": {
+                  "arguments": {
+                    "customer_id": "C-104"
+                  },
+                  "response_schema": {
+                    "items": {
+                      "additionalProperties": false,
+                      "properties": {
+                        "id": {
+                          "pattern": "^INV-[0-9]{3}$",
+                          "type": "string"
+                        },
+                        "issued_at": {
+                          "format": "date",
+                          "type": "string"
+                        },
+                        "payment_status": {
+                          "enum": [
+                            "paid",
+                            "pending",
+                            "failed"
+                          ]
+                        },
+                        "total": {
+                          "exclusiveMinimum": 0,
+                          "type": "number"
+                        }
+                      },
+                      "required": [
+                        "id",
+                        "issued_at",
+                        "payment_status",
+                        "total"
+                      ],
+                      "type": "object"
+                    },
+                    "type": "array"
+                  },
+                  "tool_schema": {
+                    "additionalProperties": false,
+                    "properties": {
+                      "customer_id": {
+                        "const": "C-104",
+                        "type": "string"
+                      }
+                    },
+                    "required": [
+                      "customer_id"
+                    ],
+                    "type": "object"
+                  }
+                },
+                "response": [
+                  {
+                    "id": "INV-001",
+                    "issued_at": "2025-01-10",
+                    "payment_status": "paid",
+                    "total": 120.0
+                  },
+                  {
+                    "id": "INV-009",
+                    "issued_at": "2025-03-02",
+                    "payment_status": "pending",
+                    "total": 245.0
+                  }
+                ],
+                "response_hash": "9813c2dca0f980fecc59278b67b6bdb210693eae13a83b251bd28ca7e3122c28",
+                "span_context": "get_invoices"
+              },
+              {
+                "fingerprint": "ae1538f2429317ed9b9cc084741ec02fee6d9b436a82e7977ae8dab240f090fc",
+                "graph_revision": "invoice-demo-v1",
+                "kind": "tool",
+                "occurrence": 0,
+                "operation": "invoice.status",
+                "overridden": false,
+                "provider": "agentflight.synthetic",
+                "request": {
+                  "arguments": {
+                    "invoice_id": "INV-001"
+                  },
+                  "response_schema": {
+                    "additionalProperties": false,
+                    "properties": {
+                      "payment_status": {
+                        "enum": [
+                          "paid",
+                          "pending",
+                          "failed"
+                        ]
+                      }
+                    },
+                    "required": [
+                      "payment_status"
+                    ],
+                    "type": "object"
+                  },
+                  "tool_schema": {
+                    "additionalProperties": false,
+                    "properties": {
+                      "invoice_id": {
+                        "pattern": "^INV-[0-9]{3}$",
+                        "type": "string"
+                      }
+                    },
+                    "required": [
+                      "invoice_id"
+                    ],
+                    "type": "object"
+                  }
+                },
+                "response": {
+                  "payment_status": "paid"
+                },
+                "response_hash": "62be0f405bb2978215d3238c16d11722ee79de42db7ea7446882258c317fad67",
+                "span_context": "read_status"
+              }
+            ]
+          },
+          "graph_revision": "invoice-demo-v1"
+        },
+        "payload_hash": "601bc16c33f5656ba650e7ea767f8d9029f62caa5cfccdd723b0a188936b2367",
+        "redaction_applied": false,
+        "run_id": "run_9c4e7074b8ed",
+        "schema_version": 1,
+        "sequence": 11,
+        "span_id": "d7416e2332bdb0b4",
+        "timestamp": "2026-12-14T21:15:11.288594Z",
+        "trace_id": "79bcb11b58c165c256a9861bdde75c4e"
+      }
+    ],
+    "final_output": {
+      "answer": "Invoice INV-001 issued 2025-01-10 is paid.",
+      "payment_status": "paid",
+      "selected_invoice": {
+        "id": "INV-001",
+        "issued_at": "2025-01-10",
+        "payment_status": "paid",
+        "total": 120.0
+      }
+    },
+    "final_state": {
+      "answer": "Invoice INV-001 issued 2025-01-10 is paid.",
+      "customer": {
+        "id": "C-104",
+        "name": "Casey Example",
+        "tier": "standard"
+      },
+      "customer_id": "C-104",
+      "evidence": [
+        {
+          "customer_id": "C-104",
+          "result": {
+            "id": "C-104",
+            "name": "Casey Example",
+            "tier": "standard"
+          },
+          "step": "customer.lookup"
+        },
+        {
+          "customer_id": "C-104",
+          "result": [
+            {
+              "id": "INV-001",
+              "issued_at": "2025-01-10",
+              "payment_status": "paid",
+              "total": 120.0
+            },
+            {
+              "id": "INV-009",
+              "issued_at": "2025-03-02",
+              "payment_status": "pending",
+              "total": 245.0
+            }
+          ],
+          "step": "invoices.list"
+        },
+        {
+          "policy": "first item",
+          "selected": "INV-001",
+          "step": "invoice.select"
+        },
+        {
+          "invoice_id": "INV-001",
+          "status": "paid",
+          "step": "invoice.status"
+        },
+        {
+          "answer": "Invoice INV-001 issued 2025-01-10 is paid.",
+          "step": "answer.format"
+        }
+      ],
+      "invoices": [
+        {
+          "id": "INV-001",
+          "issued_at": "2025-01-10",
+          "payment_status": "paid",
+          "total": 120.0
+        },
+        {
+          "id": "INV-009",
+          "issued_at": "2025-03-02",
+          "payment_status": "pending",
+          "total": 245.0
+        }
+      ],
+      "payment_status": "paid",
+      "question": "What is my latest invoice's payment status?",
+      "selected_invoice": {
+        "id": "INV-001",
+        "issued_at": "2025-01-10",
+        "payment_status": "paid",
+        "total": 120.0
+      },
+      "tool_calls": [
+        {
+          "fingerprint": "dace15309ccbfc27a86d1160ee0e8c6bb36acb6a5bd6b830309c2206eccf987a",
+          "graph_revision": "invoice-demo-v1",
+          "kind": "tool",
+          "occurrence": 0,
+          "operation": "customer.lookup",
+          "overridden": false,
+          "provider": "agentflight.synthetic",
+          "request": {
+            "arguments": {
+              "customer_id": "C-104"
+            },
+            "response_schema": {
+              "additionalProperties": false,
+              "properties": {
+                "id": {
+                  "type": "string"
+                },
+                "name": {
+                  "type": "string"
+                },
+                "tier": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "id",
+                "name",
+                "tier"
+              ],
+              "type": "object"
+            },
+            "tool_schema": {
+              "additionalProperties": false,
+              "properties": {
+                "customer_id": {
+                  "const": "C-104",
+                  "type": "string"
+                }
+              },
+              "required": [
+                "customer_id"
+              ],
+              "type": "object"
+            }
+          },
+          "response": {
+            "id": "C-104",
+            "name": "Casey Example",
+            "tier": "standard"
+          },
+          "response_hash": "897f6530edcbe898ac74f9a33c78426a58dbb02bdc672bce1f7a556837080918",
+          "span_context": "get_customer"
+        },
+        {
+          "fingerprint": "9fec733f8e51227c0a26f03ff6ce1dd07093505c0ba3e79580bb9f9398881495",
+          "graph_revision": "invoice-demo-v1",
+          "kind": "tool",
+          "occurrence": 0,
+          "operation": "invoices.list",
+          "overridden": false,
+          "provider": "agentflight.synthetic",
+          "request": {
+            "arguments": {
+              "customer_id": "C-104"
+            },
+            "response_schema": {
+              "items": {
+                "additionalProperties": false,
+                "properties": {
+                  "id": {
+                    "pattern": "^INV-[0-9]{3}$",
+                    "type": "string"
+                  },
+                  "issued_at": {
+                    "format": "date",
+                    "type": "string"
+                  },
+                  "payment_status": {
+                    "enum": [
+                      "paid",
+                      "pending",
+                      "failed"
+                    ]
+                  },
+                  "total": {
+                    "exclusiveMinimum": 0,
+                    "type": "number"
+                  }
+                },
+                "required": [
+                  "id",
+                  "issued_at",
+                  "payment_status",
+                  "total"
+                ],
+                "type": "object"
+              },
+              "type": "array"
+            },
+            "tool_schema": {
+              "additionalProperties": false,
+              "properties": {
+                "customer_id": {
+                  "const": "C-104",
+                  "type": "string"
+                }
+              },
+              "required": [
+                "customer_id"
+              ],
+              "type": "object"
+            }
+          },
+          "response": [
+            {
+              "id": "INV-001",
+              "issued_at": "2025-01-10",
+              "payment_status": "paid",
+              "total": 120.0
+            },
+            {
+              "id": "INV-009",
+              "issued_at": "2025-03-02",
+              "payment_status": "pending",
+              "total": 245.0
+            }
+          ],
+          "response_hash": "9813c2dca0f980fecc59278b67b6bdb210693eae13a83b251bd28ca7e3122c28",
+          "span_context": "get_invoices"
+        },
+        {
+          "fingerprint": "ae1538f2429317ed9b9cc084741ec02fee6d9b436a82e7977ae8dab240f090fc",
+          "graph_revision": "invoice-demo-v1",
+          "kind": "tool",
+          "occurrence": 0,
+          "operation": "invoice.status",
+          "overridden": false,
+          "provider": "agentflight.synthetic",
+          "request": {
+            "arguments": {
+              "invoice_id": "INV-001"
+            },
+            "response_schema": {
+              "additionalProperties": false,
+              "properties": {
+                "payment_status": {
+                  "enum": [
+                    "paid",
+                    "pending",
+                    "failed"
+                  ]
+                }
+              },
+              "required": [
+                "payment_status"
+              ],
+              "type": "object"
+            },
+            "tool_schema": {
+              "additionalProperties": false,
+              "properties": {
+                "invoice_id": {
+                  "pattern": "^INV-[0-9]{3}$",
+                  "type": "string"
+                }
+              },
+              "required": [
+                "invoice_id"
+              ],
+              "type": "object"
+            }
+          },
+          "response": {
+            "payment_status": "paid"
+          },
+          "response_hash": "62be0f405bb2978215d3238c16d11722ee79de42db7ea7446882258c317fad67",
+          "span_context": "read_status"
+        }
+      ]
+    },
+    "final_state_hash": "bd8519a5b1824d67fcc273e8a72e853bf0ba72ab71bcd893704ca2be3ec04d32",
+    "id": "run_9c4e7074b8ed",
+    "recordings": [
+      {
+        "fingerprint": "dace15309ccbfc27a86d1160ee0e8c6bb36acb6a5bd6b830309c2206eccf987a",
+        "graph_revision": "invoice-demo-v1",
+        "kind": "tool",
+        "occurrence": 0,
+        "operation": "customer.lookup",
+        "provider": "agentflight.synthetic",
+        "request": {
+          "arguments": {
+            "customer_id": "C-104"
+          },
+          "response_schema": {
+            "additionalProperties": false,
+            "properties": {
+              "id": {
+                "type": "string"
+              },
+              "name": {
+                "type": "string"
+              },
+              "tier": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "id",
+              "name",
+              "tier"
+            ],
+            "type": "object"
+          },
+          "tool_schema": {
+            "additionalProperties": false,
+            "properties": {
+              "customer_id": {
+                "const": "C-104",
+                "type": "string"
+              }
+            },
+            "required": [
+              "customer_id"
+            ],
+            "type": "object"
+          }
+        },
+        "response": {
+          "id": "C-104",
+          "name": "Casey Example",
+          "tier": "standard"
+        },
+        "response_hash": "897f6530edcbe898ac74f9a33c78426a58dbb02bdc672bce1f7a556837080918",
+        "schema_version": 1,
+        "span_context": "get_customer"
+      },
+      {
+        "fingerprint": "9fec733f8e51227c0a26f03ff6ce1dd07093505c0ba3e79580bb9f9398881495",
+        "graph_revision": "invoice-demo-v1",
+        "kind": "tool",
+        "occurrence": 0,
+        "operation": "invoices.list",
+        "provider": "agentflight.synthetic",
+        "request": {
+          "arguments": {
+            "customer_id": "C-104"
+          },
+          "response_schema": {
+            "items": {
+              "additionalProperties": false,
+              "properties": {
+                "id": {
+                  "pattern": "^INV-[0-9]{3}$",
+                  "type": "string"
+                },
+                "issued_at": {
+                  "format": "date",
+                  "type": "string"
+                },
+                "payment_status": {
+                  "enum": [
+                    "paid",
+                    "pending",
+                    "failed"
+                  ]
+                },
+                "total": {
+                  "exclusiveMinimum": 0,
+                  "type": "number"
+                }
+              },
+              "required": [
+                "id",
+                "issued_at",
+                "payment_status",
+                "total"
+              ],
+              "type": "object"
+            },
+            "type": "array"
+          },
+          "tool_schema": {
+            "additionalProperties": false,
+            "properties": {
+              "customer_id": {
+                "const": "C-104",
+                "type": "string"
+              }
+            },
+            "required": [
+              "customer_id"
+            ],
+            "type": "object"
+          }
+        },
+        "response": [
+          {
+            "id": "INV-001",
+            "issued_at": "2025-01-10",
+            "payment_status": "paid",
+            "total": 120.0
+          },
+          {
+            "id": "INV-009",
+            "issued_at": "2025-03-02",
+            "payment_status": "pending",
+            "total": 245.0
+          }
+        ],
+        "response_hash": "9813c2dca0f980fecc59278b67b6bdb210693eae13a83b251bd28ca7e3122c28",
+        "schema_version": 1,
+        "span_context": "get_invoices"
+      },
+      {
+        "fingerprint": "ae1538f2429317ed9b9cc084741ec02fee6d9b436a82e7977ae8dab240f090fc",
+        "graph_revision": "invoice-demo-v1",
+        "kind": "tool",
+        "occurrence": 0,
+        "operation": "invoice.status",
+        "provider": "agentflight.synthetic",
+        "request": {
+          "arguments": {
+            "invoice_id": "INV-001"
+          },
+          "response_schema": {
+            "additionalProperties": false,
+            "properties": {
+              "payment_status": {
+                "enum": [
+                  "paid",
+                  "pending",
+                  "failed"
+                ]
+              }
+            },
+            "required": [
+              "payment_status"
+            ],
+            "type": "object"
+          },
+          "tool_schema": {
+            "additionalProperties": false,
+            "properties": {
+              "invoice_id": {
+                "pattern": "^INV-[0-9]{3}$",
+                "type": "string"
+              }
+            },
+            "required": [
+              "invoice_id"
+            ],
+            "type": "object"
+          }
+        },
+        "response": {
+          "payment_status": "paid"
+        },
+        "response_hash": "62be0f405bb2978215d3238c16d11722ee79de42db7ea7446882258c317fad67",
+        "schema_version": 1,
+        "span_context": "read_status"
+      }
+    ],
+    "status": "completed",
+    "trace_id": "79bcb11b58c165c256a9861bdde75c4e"
+  }
+}

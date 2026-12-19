@@ -1,0 +1,35 @@
+name: backend
+on:
+  push:
+  pull_request:
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    services:
+      postgres:
+        image: postgres:16.9-alpine
+        env:
+          POSTGRES_DB: agentflight
+          POSTGRES_USER: agentflight
+          POSTGRES_PASSWORD: agentflight
+        ports:
+          - 5432:5432
+        options: >-
+          --health-cmd "pg_isready -U agentflight -d agentflight"
+          --health-interval 5s
+          --health-timeout 3s
+          --health-retries 10
+    env:
+      AGENTFLIGHT_DATABASE_URL: postgresql+psycopg://agentflight:agentflight@localhost:5432/agentflight
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v5
+        with:
+          enable-cache: true
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: uv sync --project backend --locked
+      - run: uv run --directory backend --project . alembic upgrade head
+      - run: uv run --directory backend --project . pytest
+      - run: uv run --project backend ruff check --config backend/pyproject.toml backend sdk tests

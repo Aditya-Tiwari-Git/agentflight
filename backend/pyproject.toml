@@ -1,0 +1,42 @@
+[project]
+name = "agentflight-backend"
+version = "0.1.0"
+description = "AgentFlight API and synthetic LangGraph demo"
+license = "Apache-2.0"
+requires-python = ">=3.12,<3.14"
+dependencies = [
+  "fastapi==0.115.12",
+  "uvicorn[standard]==0.34.2",
+  "pydantic-settings==2.9.1",
+  "sqlalchemy==2.0.41",
+  "psycopg[binary]==3.2.9",
+  "alembic==1.16.1",
+  "langgraph==0.4.8",
+  "opentelemetry-api==1.33.1",
+  "agentflight-sdk==0.2.0",
+  "httpx==0.28.1",
+]
+
+[build-system]
+requires = ["hatchling==1.27.0"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["app"]
+
+[dependency-groups]
+dev = ["pytest==8.4.0", "ruff==0.11.13"]
+
+[tool.uv.sources]
+agentflight-sdk = { path = "../sdk", editable = true }
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["../tests"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
